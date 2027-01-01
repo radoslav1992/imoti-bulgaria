@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "scrapedAt": "2026-12-31T13:46:02.140Z",
+  "date": "2027-01-01",
+  "scrapedAt": "2027-01-01T14:20:10.360Z",
   "source": "imot.bg/sredni-ceni",
   "cities": [
     {
@@ -8,11 +8,11 @@
       "key": "sofia",
       "slug": "sofiya",
       "stats": {
-        "avgPricePerSqm": 2572,
+        "avgPricePerSqm": 2581,
         "medianPricePerSqm": 2505,
         "minPricePerSqm": 1050,
-        "maxPricePerSqm": 6273,
-        "neighbourhoodCount": 144
+        "maxPricePerSqm": 6303,
+        "neighbourhoodCount": 143
       },
       "neighbourhoods": [
         {
@@ -27,27 +27,27 @@
             "pricePerSqm": 2802
           },
           "threeRoom": {
-            "price": 380709,
+            "price": 324152,
             "pricePerSqm": 2205
           },
-          "totalPricePerSqm": 2802
+          "totalPricePerSqm": 2800
         },
         {
           "name": "Банишора",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/banishora",
           "oneRoom": {
-            "price": 100045,
+            "price": 101215,
             "pricePerSqm": 2505
           },
           "twoRoom": {
-            "price": 165865,
+            "price": 165351,
             "pricePerSqm": 2556
           },
           "threeRoom": {
             "price": 260554,
-            "pricePerSqm": 2357
+            "pricePerSqm": 2362
           },
-          "totalPricePerSqm": 2474
+          "totalPricePerSqm": 2471
         },
         {
           "name": "Белите брези",
@@ -58,30 +58,30 @@
           },
           "twoRoom": {
             "price": 208740,
-            "pricePerSqm": 2964
+            "pricePerSqm": 2923
           },
           "threeRoom": {
-            "price": 320381,
-            "pricePerSqm": 2988
+            "price": 308377,
+            "pricePerSqm": 2974
           },
-          "totalPricePerSqm": 2974
+          "totalPricePerSqm": 2923
         },
         {
           "name": "Бенковски",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/benkovski",
           "oneRoom": {
-            "price": 52110,
-            "pricePerSqm": 2004
+            "price": null,
+            "pricePerSqm": null
           },
           "twoRoom": {
             "price": 176375,
             "pricePerSqm": 2204
           },
           "threeRoom": {
-            "price": 199702,
+            "price": 200526,
             "pricePerSqm": 2104
           },
-          "totalPricePerSqm": 2170
+          "totalPricePerSqm": 2187
         },
         {
           "name": "Борово",
@@ -95,10 +95,10 @@
             "pricePerSqm": 3041
           },
           "threeRoom": {
-            "price": 300589,
-            "pricePerSqm": 3148
+            "price": 300639,
+            "pricePerSqm": 3141
           },
-          "totalPricePerSqm": 3041
+          "totalPricePerSqm": 3023
         },
         {
           "name": "Ботунец",
@@ -108,14 +108,14 @@
             "pricePerSqm": 1102
           },
           "twoRoom": {
-            "price": 73155,
-            "pricePerSqm": 1302
+            "price": 69147,
+            "pricePerSqm": 1216
           },
           "threeRoom": {
             "price": 110134,
             "pricePerSqm": 1184
           },
-          "totalPricePerSqm": 1184
+          "totalPricePerSqm": 1156
         },
         {
           "name": "Ботунец 2",
@@ -142,12 +142,12 @@
             "pricePerSqm": 2579
           },
           "twoRoom": {
-            "price": 210172,
-            "pricePerSqm": 2881
+            "price": 209792,
+            "pricePerSqm": 2877
           },
           "threeRoom": {
             "price": 375799,
-            "pricePerSqm": 2915
+            "pricePerSqm": 2937
           },
           "totalPricePerSqm": 2877
         },
@@ -159,31 +159,31 @@
             "pricePerSqm": 4548
           },
           "twoRoom": {
-            "price": 197420,
-            "pricePerSqm": 3020
+            "price": 195415,
+            "pricePerSqm": 2939
           },
           "threeRoom": {
-            "price": 270575,
-            "pricePerSqm": 2807
+            "price": 270525,
+            "pricePerSqm": 2813
           },
-          "totalPricePerSqm": 2830
+          "totalPricePerSqm": 2848
         },
         {
           "name": "Витоша",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/vitosha",
           "oneRoom": {
-            "price": 130778,
-            "pricePerSqm": 2622
+            "price": 126267,
+            "pricePerSqm": 2641
           },
           "twoRoom": {
-            "price": 215586,
-            "pricePerSqm": 2917
+            "price": 216460,
+            "pricePerSqm": 2940
           },
           "threeRoom": {
-            "price": 347484,
-            "pricePerSqm": 2943
+            "price": 350746,
+            "pricePerSqm": 3000
           },
-          "totalPricePerSqm": 2901
+          "totalPricePerSqm": 2936
         },
         {
           "name": "Военна рампа",
@@ -266,7 +266,7 @@
           },
           "threeRoom": {
             "price": 199424,
-            "pricePerSqm": 2591
+            "pricePerSqm": 2524
           },
           "totalPricePerSqm": 2658
         },
@@ -278,14 +278,14 @@
             "pricePerSqm": 3181
           },
           "twoRoom": {
-            "price": 220458,
-            "pricePerSqm": 3374
+            "price": 221616,
+            "pricePerSqm": 3349
           },
           "threeRoom": {
-            "price": 340724,
-            "pricePerSqm": 3404
+            "price": 320682,
+            "pricePerSqm": 3388
           },
-          "totalPricePerSqm": 3302
+          "totalPricePerSqm": 3262
         },
         {
           "name": "Горна баня",
@@ -299,8 +299,8 @@
             "pricePerSqm": 2270
           },
           "threeRoom": {
-            "price": 286377,
-            "pricePerSqm": 2650
+            "price": 276756,
+            "pricePerSqm": 2674
           },
           "totalPricePerSqm": 2546
         },
@@ -312,14 +312,14 @@
             "pricePerSqm": 2243
           },
           "twoRoom": {
-            "price": 162150,
+            "price": 160341,
             "pricePerSqm": 2269
           },
           "threeRoom": {
-            "price": 230490,
+            "price": 232494,
             "pricePerSqm": 2121
           },
-          "totalPricePerSqm": 2151
+          "totalPricePerSqm": 2155
         },
         {
           "name": "Гоце Делчев",
@@ -329,14 +329,14 @@
             "pricePerSqm": 3186
           },
           "twoRoom": {
-            "price": 220468,
+            "price": 210447,
             "pricePerSqm": 3195
           },
           "threeRoom": {
-            "price": 342099,
-            "pricePerSqm": 3170
+            "price": 339790,
+            "pricePerSqm": 3151
           },
-          "totalPricePerSqm": 3160
+          "totalPricePerSqm": 3151
         },
         {
           "name": "Градина",
@@ -350,27 +350,27 @@
             "pricePerSqm": null
           },
           "threeRoom": {
-            "price": 368233,
-            "pricePerSqm": 3296
+            "price": 435927,
+            "pricePerSqm": 3823
           },
-          "totalPricePerSqm": 2977
+          "totalPricePerSqm": 3006
         },
         {
           "name": "Дианабад",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/dianabad",
           "oneRoom": {
             "price": 150158,
-            "pricePerSqm": 3003
+            "pricePerSqm": 3326
           },
           "twoRoom": {
-            "price": 227985,
-            "pricePerSqm": 3156
+            "price": 237054,
+            "pricePerSqm": 3162
           },
           "threeRoom": {
-            "price": 424503,
-            "pricePerSqm": 3182
+            "price": 423901,
+            "pricePerSqm": 3171
           },
-          "totalPricePerSqm": 3209
+          "totalPricePerSqm": 3210
         },
         {
           "name": "Докторски паметник",
@@ -380,14 +380,14 @@
             "pricePerSqm": 4231
           },
           "twoRoom": {
-            "price": 320582,
-            "pricePerSqm": 6166
+            "price": 315621,
+            "pricePerSqm": 6172
           },
           "threeRoom": {
-            "price": 571215,
-            "pricePerSqm": 6324
+            "price": 641364,
+            "pricePerSqm": 6451
           },
-          "totalPricePerSqm": 6273
+          "totalPricePerSqm": 6303
         },
         {
           "name": "Драгалевци",
@@ -398,11 +398,11 @@
           },
           "twoRoom": {
             "price": 220469,
-            "pricePerSqm": 2778
+            "pricePerSqm": 2805
           },
           "threeRoom": {
-            "price": 383616,
-            "pricePerSqm": 2884
+            "price": 383094,
+            "pricePerSqm": 2885
           },
           "totalPricePerSqm": 2850
         },
@@ -410,15 +410,15 @@
           "name": "Дружба 1",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/druzhba-1",
           "oneRoom": {
-            "price": 137292,
-            "pricePerSqm": 2353
+            "price": 140298,
+            "pricePerSqm": 2348
           },
           "twoRoom": {
             "price": 203232,
             "pricePerSqm": 2615
           },
           "threeRoom": {
-            "price": 299437,
+            "price": 298234,
             "pricePerSqm": 2564
           },
           "totalPricePerSqm": 2570
@@ -428,11 +428,11 @@
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/druzhba-2",
           "oneRoom": {
             "price": 116085,
-            "pricePerSqm": 2138
+            "pricePerSqm": 2144
           },
           "twoRoom": {
-            "price": 188901,
-            "pricePerSqm": 2573
+            "price": 189302,
+            "pricePerSqm": 2569
           },
           "threeRoom": {
             "price": 299807,
@@ -448,8 +448,8 @@
             "pricePerSqm": 2064
           },
           "twoRoom": {
-            "price": 197418,
-            "pricePerSqm": 2805
+            "price": 196416,
+            "pricePerSqm": 2789
           },
           "threeRoom": {
             "price": 285607,
@@ -482,14 +482,14 @@
             "pricePerSqm": 3410
           },
           "twoRoom": {
-            "price": 160341,
-            "pricePerSqm": 2775
+            "price": 165351,
+            "pricePerSqm": 2789
           },
           "threeRoom": {
             "price": 182388,
             "pricePerSqm": 2805
           },
-          "totalPricePerSqm": 2804
+          "totalPricePerSqm": 2805
         },
         {
           "name": "Захарна фабрика",
@@ -499,12 +499,12 @@
             "pricePerSqm": 3256
           },
           "twoRoom": {
-            "price": 138745,
-            "pricePerSqm": 2111
+            "price": 140198,
+            "pricePerSqm": 2232
           },
           "threeRoom": {
-            "price": 185394,
-            "pricePerSqm": 2505
+            "price": 184141,
+            "pricePerSqm": 2441
           },
           "totalPricePerSqm": 2441
         },
@@ -533,14 +533,14 @@
             "pricePerSqm": 2450
           },
           "twoRoom": {
-            "price": 204735,
-            "pricePerSqm": 2581
+            "price": 206238,
+            "pricePerSqm": 2589
           },
           "threeRoom": {
             "price": 260835,
             "pricePerSqm": 2024
           },
-          "totalPricePerSqm": 2402
+          "totalPricePerSqm": 2405
         },
         {
           "name": "Зона Б-5",
@@ -555,9 +555,9 @@
           },
           "threeRoom": {
             "price": 300258,
-            "pricePerSqm": 2917
+            "pricePerSqm": 2941
           },
-          "totalPricePerSqm": 2917
+          "totalPricePerSqm": 2921
         },
         {
           "name": "Зона Б-5-3",
@@ -588,7 +588,7 @@
             "pricePerSqm": 4284
           },
           "threeRoom": {
-            "price": 425905,
+            "price": 445447,
             "pricePerSqm": 4384
           },
           "totalPricePerSqm": 4217
@@ -601,14 +601,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 330703,
+            "price": 339722,
             "pricePerSqm": 4882
           },
           "threeRoom": {
-            "price": 507986,
-            "pricePerSqm": 4148
+            "price": 470813,
+            "pricePerSqm": 4236
           },
-          "totalPricePerSqm": 4187
+          "totalPricePerSqm": 4198
         },
         {
           "name": "Изток",
@@ -618,14 +618,14 @@
             "pricePerSqm": 4354
           },
           "twoRoom": {
-            "price": 265565,
-            "pricePerSqm": 4228
+            "price": 271076,
+            "pricePerSqm": 4250
           },
           "threeRoom": {
             "price": 450959,
-            "pricePerSqm": 4499
+            "pricePerSqm": 4470
           },
-          "totalPricePerSqm": 4357
+          "totalPricePerSqm": 4379
         },
         {
           "name": "Илинден",
@@ -640,7 +640,7 @@
           },
           "threeRoom": {
             "price": 243016,
-            "pricePerSqm": 2626
+            "pricePerSqm": 2599
           },
           "totalPricePerSqm": 2648
         },
@@ -673,10 +673,10 @@
             "pricePerSqm": 2492
           },
           "threeRoom": {
-            "price": 271344,
-            "pricePerSqm": 2440
+            "price": 273283,
+            "pricePerSqm": 2489
           },
-          "totalPricePerSqm": 2458
+          "totalPricePerSqm": 2489
         },
         {
           "name": "Княжево",
@@ -703,14 +703,14 @@
             "pricePerSqm": 2449
           },
           "twoRoom": {
-            "price": 135287,
-            "pricePerSqm": 2393
+            "price": 135788,
+            "pricePerSqm": 2315
           },
           "threeRoom": {
-            "price": 198923,
-            "pricePerSqm": 2151
+            "price": 198422,
+            "pricePerSqm": 2086
           },
-          "totalPricePerSqm": 2369
+          "totalPricePerSqm": 2342
         },
         {
           "name": "Красна поляна 2",
@@ -720,20 +720,20 @@
             "pricePerSqm": 2240
           },
           "twoRoom": {
-            "price": 146310,
-            "pricePerSqm": 2527
+            "price": 140298,
+            "pricePerSqm": 2429
           },
           "threeRoom": {
             "price": 192710,
             "pricePerSqm": 2267
           },
-          "totalPricePerSqm": 2308
+          "totalPricePerSqm": 2287
         },
         {
           "name": "Красна поляна 3",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/krasna-polyana-3",
           "oneRoom": {
-            "price": 147809,
+            "price": 147313,
             "pricePerSqm": 3026
           },
           "twoRoom": {
@@ -754,14 +754,14 @@
             "pricePerSqm": 2887
           },
           "twoRoom": {
-            "price": 235500,
-            "pricePerSqm": 3189
+            "price": 228982,
+            "pricePerSqm": 3166
           },
           "threeRoom": {
-            "price": 312464,
-            "pricePerSqm": 2987
+            "price": 314068,
+            "pricePerSqm": 2934
           },
-          "totalPricePerSqm": 3006
+          "totalPricePerSqm": 2994
         },
         {
           "name": "Кръстова вада",
@@ -771,48 +771,48 @@
             "pricePerSqm": 3182
           },
           "twoRoom": {
-            "price": 235640,
-            "pricePerSqm": 3235
+            "price": 232852,
+            "pricePerSqm": 3264
           },
           "threeRoom": {
             "price": 369781,
             "pricePerSqm": 3227
           },
-          "totalPricePerSqm": 3242
+          "totalPricePerSqm": 3263
         },
         {
           "name": "Лагера",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/lagera",
           "oneRoom": {
             "price": 116347,
-            "pricePerSqm": 3748
+            "pricePerSqm": 4058
           },
           "twoRoom": {
             "price": 206809,
-            "pricePerSqm": 3143
+            "pricePerSqm": 3142
           },
           "threeRoom": {
-            "price": 363773,
-            "pricePerSqm": 3250
+            "price": 359357,
+            "pricePerSqm": 3240
           },
-          "totalPricePerSqm": 3165
+          "totalPricePerSqm": 3156
         },
         {
           "name": "Левски",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/levski",
           "oneRoom": {
-            "price": 151655,
-            "pricePerSqm": 2241
+            "price": 149984,
+            "pricePerSqm": 2238
           },
           "twoRoom": {
-            "price": 140210,
+            "price": 140209,
             "pricePerSqm": 1997
           },
           "threeRoom": {
             "price": 205437,
-            "pricePerSqm": 1896
+            "pricePerSqm": 1924
           },
-          "totalPricePerSqm": 1938
+          "totalPricePerSqm": 1939
         },
         {
           "name": "Левски В",
@@ -822,12 +822,12 @@
             "pricePerSqm": 2226
           },
           "twoRoom": {
-            "price": 142302,
-            "pricePerSqm": 2067
+            "price": 142703,
+            "pricePerSqm": 2099
           },
           "threeRoom": {
-            "price": 204627,
-            "pricePerSqm": 1869
+            "price": 203345,
+            "pricePerSqm": 1894
           },
           "totalPricePerSqm": 1929
         },
@@ -844,9 +844,9 @@
           },
           "threeRoom": {
             "price": 214446,
-            "pricePerSqm": 2102
+            "pricePerSqm": 2091
           },
-          "totalPricePerSqm": 2074
+          "totalPricePerSqm": 2064
         },
         {
           "name": "Летище София",
@@ -860,10 +860,10 @@
             "pricePerSqm": null
           },
           "threeRoom": {
-            "price": 295628,
-            "pricePerSqm": 2421
+            "price": 293123,
+            "pricePerSqm": 2485
           },
-          "totalPricePerSqm": 2300
+          "totalPricePerSqm": 2421
         },
         {
           "name": "Лозенец",
@@ -873,14 +873,14 @@
             "pricePerSqm": 4930
           },
           "twoRoom": {
-            "price": 299888,
-            "pricePerSqm": 4138
+            "price": 300639,
+            "pricePerSqm": 4173
           },
           "threeRoom": {
             "price": 471002,
-            "pricePerSqm": 4088
+            "pricePerSqm": 4091
           },
-          "totalPricePerSqm": 4047
+          "totalPricePerSqm": 4051
         },
         {
           "name": "Люлин - център",
@@ -894,10 +894,10 @@
             "pricePerSqm": 2189
           },
           "threeRoom": {
-            "price": 233296,
+            "price": 234198,
             "pricePerSqm": 1905
           },
-          "totalPricePerSqm": 1989
+          "totalPricePerSqm": 1992
         },
         {
           "name": "Люлин 1",
@@ -908,7 +908,7 @@
           },
           "twoRoom": {
             "price": 130276,
-            "pricePerSqm": 2029
+            "pricePerSqm": 2035
           },
           "threeRoom": {
             "price": 166348,
@@ -931,22 +931,22 @@
             "price": 218384,
             "pricePerSqm": 2109
           },
-          "totalPricePerSqm": 2036
+          "totalPricePerSqm": 2034
         },
         {
           "name": "Люлин 2",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/lyulin-2",
           "oneRoom": {
-            "price": 102718,
-            "pricePerSqm": 2121
+            "price": 102217,
+            "pricePerSqm": 2099
           },
           "twoRoom": {
             "price": 148315,
             "pricePerSqm": 2043
           },
           "threeRoom": {
-            "price": 194213,
-            "pricePerSqm": 1935
+            "price": 194112,
+            "pricePerSqm": 1956
           },
           "totalPricePerSqm": 2022
         },
@@ -963,7 +963,7 @@
           },
           "threeRoom": {
             "price": 187398,
-            "pricePerSqm": 2117
+            "pricePerSqm": 2063
           },
           "totalPricePerSqm": 2203
         },
@@ -971,52 +971,52 @@
           "name": "Люлин 4",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/lyulin-4",
           "oneRoom": {
-            "price": 118752,
+            "price": 117750,
             "pricePerSqm": 2791
           },
           "twoRoom": {
             "price": 145298,
-            "pricePerSqm": 2277
+            "pricePerSqm": 2296
           },
           "threeRoom": {
-            "price": 200425,
-            "pricePerSqm": 2092
+            "price": 196417,
+            "pricePerSqm": 2093
           },
-          "totalPricePerSqm": 2233
+          "totalPricePerSqm": 2266
         },
         {
           "name": "Люлин 5",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/lyulin-5",
           "oneRoom": {
-            "price": 96204,
-            "pricePerSqm": 2119
+            "price": 95202,
+            "pricePerSqm": 2087
           },
           "twoRoom": {
             "price": 130277,
-            "pricePerSqm": 1988
+            "pricePerSqm": 1971
           },
           "threeRoom": {
             "price": 204305,
             "pricePerSqm": 1787
           },
-          "totalPricePerSqm": 1877
+          "totalPricePerSqm": 1874
         },
         {
           "name": "Люлин 6",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/lyulin-6",
           "oneRoom": {
-            "price": 117499,
-            "pricePerSqm": 2542
+            "price": 119955,
+            "pricePerSqm": 2594
           },
           "twoRoom": {
-            "price": 149743,
-            "pricePerSqm": 2035
+            "price": 149317,
+            "pricePerSqm": 2021
           },
           "threeRoom": {
             "price": 205437,
             "pricePerSqm": 1970
           },
-          "totalPricePerSqm": 2054
+          "totalPricePerSqm": 2052
         },
         {
           "name": "Люлин 7",
@@ -1026,12 +1026,12 @@
             "pricePerSqm": 2641
           },
           "twoRoom": {
-            "price": 151903,
-            "pricePerSqm": 2562
+            "price": 150319,
+            "pricePerSqm": 2550
           },
           "threeRoom": {
-            "price": 192409,
-            "pricePerSqm": 2211
+            "price": 189402,
+            "pricePerSqm": 2254
           },
           "totalPricePerSqm": 2478
         },
@@ -1044,7 +1044,7 @@
           },
           "twoRoom": {
             "price": 123902,
-            "pricePerSqm": 2168
+            "pricePerSqm": 2136
           },
           "threeRoom": {
             "price": 225446,
@@ -1056,33 +1056,33 @@
           "name": "Люлин 9",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/lyulin-9",
           "oneRoom": {
-            "price": 99461,
-            "pricePerSqm": 2156
+            "price": 103719,
+            "pricePerSqm": 2220
           },
           "twoRoom": {
-            "price": 123170,
+            "price": 122260,
             "pricePerSqm": 1753
           },
           "threeRoom": {
-            "price": 183390,
+            "price": 183474,
             "pricePerSqm": 1827
           },
-          "totalPricePerSqm": 1774
+          "totalPricePerSqm": 1775
         },
         {
           "name": "Малинова долина",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/malinova-dolina",
           "oneRoom": {
-            "price": 108230,
+            "price": 107228,
             "pricePerSqm": 2459
           },
           "twoRoom": {
-            "price": 174370,
-            "pricePerSqm": 2458
+            "price": 174350,
+            "pricePerSqm": 2457
           },
           "threeRoom": {
-            "price": 267973,
-            "pricePerSqm": 2404
+            "price": 267290,
+            "pricePerSqm": 2402
           },
           "totalPricePerSqm": 2417
         },
@@ -1090,18 +1090,18 @@
           "name": "Манастирски ливади",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/manastirski-livadi",
           "oneRoom": {
-            "price": 151477,
-            "pricePerSqm": 3044
+            "price": 146621,
+            "pricePerSqm": 3006
           },
           "twoRoom": {
-            "price": 227834,
-            "pricePerSqm": 2997
+            "price": 225479,
+            "pricePerSqm": 2992
           },
           "threeRoom": {
-            "price": 348741,
+            "price": 349744,
             "pricePerSqm": 2887
           },
-          "totalPricePerSqm": 2904
+          "totalPricePerSqm": 2903
         },
         {
           "name": "Медицинска академия",
@@ -1111,14 +1111,14 @@
             "pricePerSqm": 5172
           },
           "twoRoom": {
-            "price": 228486,
-            "pricePerSqm": 3576
+            "price": 245522,
+            "pricePerSqm": 3605
           },
           "threeRoom": {
             "price": 373208,
-            "pricePerSqm": 3602
+            "pricePerSqm": 3477
           },
-          "totalPricePerSqm": 3660
+          "totalPricePerSqm": 3688
         },
         {
           "name": "Младост 1",
@@ -1128,14 +1128,14 @@
             "pricePerSqm": 3369
           },
           "twoRoom": {
-            "price": 193411,
-            "pricePerSqm": 3014
+            "price": 193160,
+            "pricePerSqm": 2943
           },
           "threeRoom": {
-            "price": 291620,
-            "pricePerSqm": 2725
+            "price": 296325,
+            "pricePerSqm": 2739
           },
-          "totalPricePerSqm": 2800
+          "totalPricePerSqm": 2796
         },
         {
           "name": "Младост 1А",
@@ -1149,10 +1149,10 @@
             "pricePerSqm": 2937
           },
           "threeRoom": {
-            "price": 360767,
+            "price": 370778,
             "pricePerSqm": 3014
           },
-          "totalPricePerSqm": 3120
+          "totalPricePerSqm": 3014
         },
         {
           "name": "Младост 2",
@@ -1162,29 +1162,29 @@
             "pricePerSqm": 3469
           },
           "twoRoom": {
-            "price": 185394,
+            "price": 190405,
             "pricePerSqm": 2800
           },
           "threeRoom": {
             "price": 262007,
-            "pricePerSqm": 2770
+            "pricePerSqm": 2751
           },
-          "totalPricePerSqm": 2802
+          "totalPricePerSqm": 2801
         },
         {
           "name": "Младост 3",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/mladost-3",
           "oneRoom": {
-            "price": 120857,
-            "pricePerSqm": 2785
+            "price": 117850,
+            "pricePerSqm": 2755
           },
           "twoRoom": {
             "price": 206840,
             "pricePerSqm": 2913
           },
           "threeRoom": {
-            "price": 350746,
-            "pricePerSqm": 3014
+            "price": 363473,
+            "pricePerSqm": 3035
           },
           "totalPricePerSqm": 2959
         },
@@ -1196,11 +1196,11 @@
             "pricePerSqm": 2930
           },
           "twoRoom": {
-            "price": 196417,
-            "pricePerSqm": 2667
+            "price": 194914,
+            "pricePerSqm": 2666
           },
           "threeRoom": {
-            "price": 306616,
+            "price": 305181,
             "pricePerSqm": 2373
           },
           "totalPricePerSqm": 2505
@@ -1209,8 +1209,8 @@
           "name": "Модерно предградие",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/moderno-predgradie",
           "oneRoom": {
-            "price": 53874,
-            "pricePerSqm": 1663
+            "price": 57121,
+            "pricePerSqm": 1728
           },
           "twoRoom": {
             "price": 121380,
@@ -1218,7 +1218,7 @@
           },
           "threeRoom": {
             "price": 182852,
-            "pricePerSqm": 1600
+            "pricePerSqm": 1603
           },
           "totalPricePerSqm": 1605
         },
@@ -1230,12 +1230,12 @@
             "pricePerSqm": 3440
           },
           "twoRoom": {
-            "price": 195415,
-            "pricePerSqm": 3294
+            "price": 194163,
+            "pricePerSqm": 3154
           },
           "threeRoom": {
-            "price": 240509,
-            "pricePerSqm": 3006
+            "price": 241512,
+            "pricePerSqm": 3012
           },
           "totalPricePerSqm": 3037
         },
@@ -1277,16 +1277,16 @@
           "name": "Надежда 1",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/nadezhda-1",
           "oneRoom": {
-            "price": 125266,
-            "pricePerSqm": 2667
+            "price": 122711,
+            "pricePerSqm": 2665
           },
           "twoRoom": {
-            "price": 156039,
+            "price": 158336,
             "pricePerSqm": 2451
           },
           "threeRoom": {
-            "price": 225624,
-            "pricePerSqm": 2368
+            "price": 225770,
+            "pricePerSqm": 2369
           },
           "totalPricePerSqm": 2380
         },
@@ -1298,31 +1298,31 @@
             "pricePerSqm": 3069
           },
           "twoRoom": {
-            "price": 162320,
+            "price": 162295,
             "pricePerSqm": 2288
           },
           "threeRoom": {
-            "price": 230490,
-            "pricePerSqm": 2427
+            "price": 230440,
+            "pricePerSqm": 2435
           },
-          "totalPricePerSqm": 2404
+          "totalPricePerSqm": 2399
         },
         {
           "name": "Надежда 3",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/nadezhda-3",
           "oneRoom": {
-            "price": 107228,
+            "price": 106125,
             "pricePerSqm": 2868
           },
           "twoRoom": {
-            "price": 160340,
+            "price": 140549,
             "pricePerSqm": 2106
           },
           "threeRoom": {
-            "price": 211449,
-            "pricePerSqm": 2114
+            "price": 207441,
+            "pricePerSqm": 2134
           },
-          "totalPricePerSqm": 2111
+          "totalPricePerSqm": 2212
         },
         {
           "name": "Надежда 4",
@@ -1332,12 +1332,12 @@
             "pricePerSqm": 2832
           },
           "twoRoom": {
-            "price": 159339,
-            "pricePerSqm": 2322
+            "price": 159840,
+            "pricePerSqm": 2334
           },
           "threeRoom": {
-            "price": 203583,
-            "pricePerSqm": 2253
+            "price": 197670,
+            "pricePerSqm": 2258
           },
           "totalPricePerSqm": 2312
         },
@@ -1356,7 +1356,7 @@
             "price": 195782,
             "pricePerSqm": 1703
           },
-          "totalPricePerSqm": 1769
+          "totalPricePerSqm": 1768
         },
         {
           "name": "Обеля 1",
@@ -1379,8 +1379,8 @@
           "name": "Обеля 2",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/obelya-2",
           "oneRoom": {
-            "price": 113240,
-            "pricePerSqm": 2484
+            "price": 111487,
+            "pricePerSqm": 2421
           },
           "twoRoom": {
             "price": 123034,
@@ -1390,7 +1390,7 @@
             "price": 186464,
             "pricePerSqm": 1916
           },
-          "totalPricePerSqm": 1921
+          "totalPricePerSqm": 1919
         },
         {
           "name": "Оборище",
@@ -1400,12 +1400,12 @@
             "pricePerSqm": 3994
           },
           "twoRoom": {
-            "price": 300527,
-            "pricePerSqm": 4089
+            "price": 300582,
+            "pricePerSqm": 4087
           },
           "threeRoom": {
             "price": 420895,
-            "pricePerSqm": 3974
+            "pricePerSqm": 3983
           },
           "totalPricePerSqm": 4008
         },
@@ -1413,18 +1413,18 @@
           "name": "Овча купел",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/ovcha-kupel",
           "oneRoom": {
-            "price": 125266,
-            "pricePerSqm": 2862
+            "price": 117199,
+            "pricePerSqm": 2859
           },
           "twoRoom": {
-            "price": 166716,
-            "pricePerSqm": 2343
+            "price": 165351,
+            "pricePerSqm": 2332
           },
           "threeRoom": {
-            "price": 248163,
-            "pricePerSqm": 2256
+            "price": 248400,
+            "pricePerSqm": 2254
           },
-          "totalPricePerSqm": 2294
+          "totalPricePerSqm": 2289
         },
         {
           "name": "Овча купел 1",
@@ -1434,28 +1434,28 @@
             "pricePerSqm": 2658
           },
           "twoRoom": {
-            "price": 152775,
-            "pricePerSqm": 2181
+            "price": 151431,
+            "pricePerSqm": 2186
           },
           "threeRoom": {
             "price": 248399,
             "pricePerSqm": 2250
           },
-          "totalPricePerSqm": 2220
+          "totalPricePerSqm": 2218
         },
         {
           "name": "Овча купел 2",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/ovcha-kupel-2",
           "oneRoom": {
-            "price": 130277,
-            "pricePerSqm": 2658
+            "price": 125266,
+            "pricePerSqm": 2556
           },
           "twoRoom": {
             "price": 150319,
-            "pricePerSqm": 2250
+            "pricePerSqm": 2252
           },
           "threeRoom": {
-            "price": 225619,
+            "price": 225980,
             "pricePerSqm": 2154
           },
           "totalPricePerSqm": 2182
@@ -1468,14 +1468,14 @@
             "pricePerSqm": 2295
           },
           "twoRoom": {
-            "price": 140298,
-            "pricePerSqm": 2053
+            "price": 140610,
+            "pricePerSqm": 2079
           },
           "threeRoom": {
             "price": 189352,
             "pricePerSqm": 1869
           },
-          "totalPricePerSqm": 2004
+          "totalPricePerSqm": 2008
         },
         {
           "name": "ПЗ Илиянци",
@@ -1519,14 +1519,14 @@
             "pricePerSqm": 2998
           },
           "twoRoom": {
-            "price": 198061,
-            "pricePerSqm": 2468
+            "price": 195415,
+            "pricePerSqm": 2448
           },
           "threeRoom": {
-            "price": 297300,
-            "pricePerSqm": 2713
+            "price": 297633,
+            "pricePerSqm": 2701
           },
-          "totalPricePerSqm": 2699
+          "totalPricePerSqm": 2698
         },
         {
           "name": "Подуяне",
@@ -1541,20 +1541,20 @@
           },
           "threeRoom": {
             "price": 300639,
-            "pricePerSqm": 2513
+            "pricePerSqm": 2509
           },
-          "totalPricePerSqm": 2538
+          "totalPricePerSqm": 2531
         },
         {
           "name": "Полигона",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/poligona",
           "oneRoom": {
-            "price": 142302,
-            "pricePerSqm": 2930
+            "price": 125266,
+            "pricePerSqm": 3251
           },
           "twoRoom": {
             "price": 225088,
-            "pricePerSqm": 2884
+            "pricePerSqm": 2831
           },
           "threeRoom": {
             "price": 349341,
@@ -1570,7 +1570,7 @@
             "pricePerSqm": 3063
           },
           "twoRoom": {
-            "price": 157334,
+            "price": 162345,
             "pricePerSqm": 2707
           },
           "threeRoom": {
@@ -1587,12 +1587,12 @@
             "pricePerSqm": 2492
           },
           "twoRoom": {
-            "price": 219967,
-            "pricePerSqm": 3117
+            "price": 217713,
+            "pricePerSqm": 3116
           },
           "threeRoom": {
             "price": 321794,
-            "pricePerSqm": 3019
+            "pricePerSqm": 3043
           },
           "totalPricePerSqm": 2995
         },
@@ -1626,9 +1626,9 @@
           },
           "threeRoom": {
             "price": 235501,
-            "pricePerSqm": 2669
+            "pricePerSqm": 2701
           },
-          "totalPricePerSqm": 2633
+          "totalPricePerSqm": 2638
         },
         {
           "name": "Свобода",
@@ -1638,14 +1638,14 @@
             "pricePerSqm": 2983
           },
           "twoRoom": {
-            "price": 133784,
-            "pricePerSqm": 2236
+            "price": 135788,
+            "pricePerSqm": 2269
           },
           "threeRoom": {
             "price": 170362,
-            "pricePerSqm": 2147
+            "pricePerSqm": 2175
           },
-          "totalPricePerSqm": 2240
+          "totalPricePerSqm": 2299
         },
         {
           "name": "Сердика",
@@ -1655,14 +1655,14 @@
             "pricePerSqm": 2605
           },
           "twoRoom": {
-            "price": 170362,
-            "pricePerSqm": 2405
+            "price": 171362,
+            "pricePerSqm": 2401
           },
           "threeRoom": {
-            "price": 270721,
-            "pricePerSqm": 2413
+            "price": 260554,
+            "pricePerSqm": 2365
           },
-          "totalPricePerSqm": 2420
+          "totalPricePerSqm": 2416
         },
         {
           "name": "Симеоново",
@@ -1672,14 +1672,14 @@
             "pricePerSqm": 2108
           },
           "twoRoom": {
-            "price": 200426,
-            "pricePerSqm": 2539
+            "price": 197913,
+            "pricePerSqm": 2537
           },
           "threeRoom": {
-            "price": 330703,
+            "price": 332506,
             "pricePerSqm": 2598
           },
-          "totalPricePerSqm": 2592
+          "totalPricePerSqm": 2575
         },
         {
           "name": "Славия",
@@ -1689,65 +1689,65 @@
             "pricePerSqm": 1860
           },
           "twoRoom": {
-            "price": 177294,
-            "pricePerSqm": 2448
+            "price": 173777,
+            "pricePerSqm": 2346
           },
           "threeRoom": {
-            "price": 260409,
-            "pricePerSqm": 2216
+            "price": 259552,
+            "pricePerSqm": 2189
           },
-          "totalPricePerSqm": 2221
+          "totalPricePerSqm": 2216
         },
         {
           "name": "Слатина",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/slatina",
           "oneRoom": {
-            "price": 138294,
-            "pricePerSqm": 2609
+            "price": 141801,
+            "pricePerSqm": 2903
           },
           "twoRoom": {
-            "price": 165351,
-            "pricePerSqm": 2686
+            "price": 163347,
+            "pricePerSqm": 2651
           },
           "threeRoom": {
             "price": 240511,
-            "pricePerSqm": 2668
+            "pricePerSqm": 2663
           },
-          "totalPricePerSqm": 2704
+          "totalPricePerSqm": 2679
         },
         {
           "name": "Стрелбище",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/strelbishte",
           "oneRoom": {
-            "price": 305908,
-            "pricePerSqm": 2487
+            "price": 261184,
+            "pricePerSqm": 2675
           },
           "twoRoom": {
-            "price": 250426,
-            "pricePerSqm": 3291
+            "price": 252637,
+            "pricePerSqm": 3252
           },
           "threeRoom": {
-            "price": 363523,
-            "pricePerSqm": 3365
+            "price": 367982,
+            "pricePerSqm": 3359
           },
-          "totalPricePerSqm": 3314
+          "totalPricePerSqm": 3295
         },
         {
           "name": "Студентски град",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/studentski-grad",
           "oneRoom": {
-            "price": 128272,
-            "pricePerSqm": 3027
+            "price": 127270,
+            "pricePerSqm": 3000
           },
           "twoRoom": {
-            "price": 182187,
-            "pricePerSqm": 2701
+            "price": 183285,
+            "pricePerSqm": 2704
           },
           "threeRoom": {
-            "price": 269573,
-            "pricePerSqm": 2563
+            "price": 270192,
+            "pricePerSqm": 2564
           },
-          "totalPricePerSqm": 2683
+          "totalPricePerSqm": 2688
         },
         {
           "name": "Сухата река",
@@ -1757,11 +1757,11 @@
             "pricePerSqm": 2421
           },
           "twoRoom": {
-            "price": 165351,
-            "pricePerSqm": 2505
+            "price": 167356,
+            "pricePerSqm": 2533
           },
           "threeRoom": {
-            "price": 250282,
+            "price": 250031,
             "pricePerSqm": 2509
           },
           "totalPricePerSqm": 2507
@@ -1791,14 +1791,14 @@
             "pricePerSqm": 2633
           },
           "twoRoom": {
-            "price": 150309,
-            "pricePerSqm": 2304
+            "price": 150319,
+            "pricePerSqm": 2301
           },
           "threeRoom": {
             "price": 195415,
             "pricePerSqm": 2430
           },
-          "totalPricePerSqm": 2374
+          "totalPricePerSqm": 2348
         },
         {
           "name": "Требич",
@@ -1829,10 +1829,10 @@
             "pricePerSqm": 2405
           },
           "threeRoom": {
-            "price": 245517,
-            "pricePerSqm": 2518
+            "price": 245512,
+            "pricePerSqm": 2505
           },
-          "totalPricePerSqm": 2505
+          "totalPricePerSqm": 2455
         },
         {
           "name": "Филиповци",
@@ -1855,8 +1855,8 @@
           "name": "Фондови жилища",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/fondovi-zhilishta",
           "oneRoom": {
-            "price": 106621,
-            "pricePerSqm": 2470
+            "price": 110224,
+            "pricePerSqm": 2563
           },
           "twoRoom": {
             "price": 129264,
@@ -1866,24 +1866,24 @@
             "price": 210447,
             "pricePerSqm": 2266
           },
-          "totalPricePerSqm": 2377
+          "totalPricePerSqm": 2384
         },
         {
           "name": "Хаджи Димитър",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/hadzhi-dimitar",
           "oneRoom": {
             "price": 123763,
-            "pricePerSqm": 2750
+            "pricePerSqm": 2739
           },
           "twoRoom": {
-            "price": 169360,
-            "pricePerSqm": 2609
+            "price": 168859,
+            "pricePerSqm": 2611
           },
           "threeRoom": {
-            "price": 258550,
-            "pricePerSqm": 2567
+            "price": 259552,
+            "pricePerSqm": 2566
           },
-          "totalPricePerSqm": 2593
+          "totalPricePerSqm": 2589
         },
         {
           "name": "Хиподрума",
@@ -1893,14 +1893,14 @@
             "pricePerSqm": 3127
           },
           "twoRoom": {
-            "price": 235501,
-            "pricePerSqm": 3444
+            "price": 235951,
+            "pricePerSqm": 3429
           },
           "threeRoom": {
             "price": 315571,
-            "pricePerSqm": 3155
+            "pricePerSqm": 3286
           },
-          "totalPricePerSqm": 3305
+          "totalPricePerSqm": 3320
         },
         {
           "name": "Хладилника",
@@ -1910,31 +1910,31 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 271778,
-            "pricePerSqm": 3727
+            "price": 263360,
+            "pricePerSqm": 3639
           },
           "threeRoom": {
-            "price": 417287,
-            "pricePerSqm": 3577
+            "price": 410072,
+            "pricePerSqm": 3467
           },
-          "totalPricePerSqm": 3584
+          "totalPricePerSqm": 3489
         },
         {
           "name": "Център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/tsentar",
           "oneRoom": {
             "price": 157529,
-            "pricePerSqm": 3806
+            "pricePerSqm": 3732
           },
           "twoRoom": {
-            "price": 235450,
-            "pricePerSqm": 3451
+            "price": 235400,
+            "pricePerSqm": 3439
           },
           "threeRoom": {
-            "price": 350245,
-            "pricePerSqm": 3528
+            "price": 350741,
+            "pricePerSqm": 3544
           },
-          "totalPricePerSqm": 3499
+          "totalPricePerSqm": 3504
         },
         {
           "name": "Яворов",
@@ -1944,12 +1944,12 @@
             "pricePerSqm": 4231
           },
           "twoRoom": {
-            "price": 311587,
-            "pricePerSqm": 4597
+            "price": 325542,
+            "pricePerSqm": 4609
           },
           "threeRoom": {
-            "price": 395842,
-            "pricePerSqm": 4251
+            "price": 397846,
+            "pricePerSqm": 4347
           },
           "totalPricePerSqm": 4492
         },
@@ -1968,7 +1968,7 @@
             "price": 408869,
             "pricePerSqm": 3141
           },
-          "totalPricePerSqm": 2713
+          "totalPricePerSqm": 3141
         },
         {
           "name": "в.з.Врана - Герман",
@@ -2114,14 +2114,14 @@
             "pricePerSqm": 2229
           },
           "twoRoom": {
-            "price": 155269,
+            "price": 155219,
             "pricePerSqm": 2159
           },
           "threeRoom": {
-            "price": 259300,
-            "pricePerSqm": 2405
+            "price": 254916,
+            "pricePerSqm": 2402
           },
-          "totalPricePerSqm": 2209
+          "totalPricePerSqm": 2206
         },
         {
           "name": "гр. Бухово",
@@ -2131,14 +2131,14 @@
             "pricePerSqm": 1648
           },
           "twoRoom": {
-            "price": 90592,
-            "pricePerSqm": 1676
+            "price": 96004,
+            "pricePerSqm": 1714
           },
           "threeRoom": {
             "price": null,
             "pricePerSqm": null
           },
-          "totalPricePerSqm": 1676
+          "totalPricePerSqm": 1714
         },
         {
           "name": "гр. Нови Искър",
@@ -2203,10 +2203,10 @@
             "pricePerSqm": 2653
           },
           "threeRoom": {
-            "price": 300639,
-            "pricePerSqm": 2518
+            "price": 301357,
+            "pricePerSqm": 2509
           },
-          "totalPricePerSqm": 2518
+          "totalPricePerSqm": 2517
         },
         {
           "name": "м-т Детски град",
@@ -2229,8 +2229,8 @@
           "name": "м-т Камбаните",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/m-t-kambanite",
           "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
+            "price": 80160,
+            "pricePerSqm": 2672
           },
           "twoRoom": {
             "price": 226222,
@@ -2254,10 +2254,10 @@
             "pricePerSqm": null
           },
           "threeRoom": {
-            "price": 438332,
-            "pricePerSqm": 3589
+            "price": 360767,
+            "pricePerSqm": 3571
           },
-          "totalPricePerSqm": 3607
+          "totalPricePerSqm": 3589
         },
         {
           "name": "с. Бистрица",
@@ -2318,14 +2318,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 119253,
-            "pricePerSqm": 1703
+            "price": 110234,
+            "pricePerSqm": 1574
           },
           "threeRoom": {
             "price": null,
             "pricePerSqm": null
           },
-          "totalPricePerSqm": 1703
+          "totalPricePerSqm": 1574
         },
         {
           "name": "с. Желява",
@@ -2390,10 +2390,10 @@
             "pricePerSqm": 2258
           },
           "threeRoom": {
-            "price": 253308,
+            "price": 256084,
             "pricePerSqm": 2411
           },
-          "totalPricePerSqm": 2395
+          "totalPricePerSqm": 2386
         },
         {
           "name": "с. Мало Бучино",
@@ -2413,23 +2413,6 @@
           "totalPricePerSqm": 1263
         },
         {
-          "name": "с. Мировяне",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/s-mirovyane",
-          "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "twoRoom": {
-            "price": 146812,
-            "pricePerSqm": 1668
-          },
-          "threeRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "totalPricePerSqm": 1668
-        },
-        {
           "name": "с. Панчарево",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-sofiya/s-pancharevo",
           "oneRoom": {
@@ -2438,13 +2421,13 @@
           },
           "twoRoom": {
             "price": 202390,
-            "pricePerSqm": 2728
+            "pricePerSqm": 2772
           },
           "threeRoom": {
             "price": 315805,
             "pricePerSqm": 2805
           },
-          "totalPricePerSqm": 2772
+          "totalPricePerSqm": 2779
         },
         {
           "name": "с. Световрачене",
@@ -2470,19 +2453,19 @@
       "key": "plovdiv",
       "slug": "plovdiv",
       "stats": {
-        "avgPricePerSqm": 1604,
-        "medianPricePerSqm": 1531,
+        "avgPricePerSqm": 1588,
+        "medianPricePerSqm": 1512,
         "minPricePerSqm": 1024,
         "maxPricePerSqm": 2475,
-        "neighbourhoodCount": 39
+        "neighbourhoodCount": 38
       },
       "neighbourhoods": [
         {
           "name": "Беломорски",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/belomorski",
           "oneRoom": {
-            "price": 59676,
-            "pricePerSqm": 1294
+            "price": 60227,
+            "pricePerSqm": 1307
           },
           "twoRoom": {
             "price": 84078,
@@ -2492,7 +2475,7 @@
             "price": 131980,
             "pricePerSqm": 1154
           },
-          "totalPricePerSqm": 1162
+          "totalPricePerSqm": 1171
         },
         {
           "name": "Брезовско шосе",
@@ -2526,21 +2509,21 @@
             "price": 149317,
             "pricePerSqm": 1402
           },
-          "totalPricePerSqm": 1347
+          "totalPricePerSqm": 1349
         },
         {
           "name": "Гагарин",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/gagarin",
           "oneRoom": {
             "price": 50006,
-            "pricePerSqm": 1136
+            "pricePerSqm": 1106
           },
           "twoRoom": {
             "price": 87185,
-            "pricePerSqm": 1296
+            "pricePerSqm": 1292
           },
           "threeRoom": {
-            "price": 143405,
+            "price": 145309,
             "pricePerSqm": 1309
           },
           "totalPricePerSqm": 1301
@@ -2570,14 +2553,14 @@
             "pricePerSqm": 1586
           },
           "twoRoom": {
-            "price": 109232,
-            "pricePerSqm": 1506
+            "price": 109028,
+            "pricePerSqm": 1497
           },
           "threeRoom": {
-            "price": 161554,
-            "pricePerSqm": 1420
+            "price": 161623,
+            "pricePerSqm": 1427
           },
-          "totalPricePerSqm": 1497
+          "totalPricePerSqm": 1492
         },
         {
           "name": "Захарна фабрика",
@@ -2604,14 +2587,14 @@
             "pricePerSqm": 1190
           },
           "twoRoom": {
-            "price": 78166,
-            "pricePerSqm": 1302
+            "price": 77414,
+            "pricePerSqm": 1287
           },
           "threeRoom": {
-            "price": 93498,
-            "pricePerSqm": 1260
+            "price": 94791,
+            "pricePerSqm": 1255
           },
-          "totalPricePerSqm": 1277
+          "totalPricePerSqm": 1259
         },
         {
           "name": "Източна дъга",
@@ -2723,14 +2706,14 @@
             "pricePerSqm": 1756
           },
           "twoRoom": {
-            "price": 158336,
+            "price": 156833,
             "pricePerSqm": 2252
           },
           "threeRoom": {
             "price": 232895,
             "pricePerSqm": 2389
           },
-          "totalPricePerSqm": 2264
+          "totalPricePerSqm": 2296
         },
         {
           "name": "Каменица 2",
@@ -2740,14 +2723,14 @@
             "pricePerSqm": 1907
           },
           "twoRoom": {
-            "price": 119754,
-            "pricePerSqm": 1689
+            "price": 118502,
+            "pricePerSqm": 1666
           },
           "threeRoom": {
-            "price": 162365,
-            "pricePerSqm": 1783
+            "price": 160692,
+            "pricePerSqm": 1743
           },
-          "totalPricePerSqm": 1710
+          "totalPricePerSqm": 1701
         },
         {
           "name": "Капана",
@@ -2774,14 +2757,14 @@
             "pricePerSqm": 1081
           },
           "twoRoom": {
-            "price": 93198,
-            "pricePerSqm": 1242
+            "price": 93136,
+            "pricePerSqm": 1238
           },
           "threeRoom": {
-            "price": 127270,
-            "pricePerSqm": 1194
+            "price": 126268,
+            "pricePerSqm": 1190
           },
-          "totalPricePerSqm": 1203
+          "totalPricePerSqm": 1201
         },
         {
           "name": "Коматевски възел",
@@ -2791,14 +2774,14 @@
             "pricePerSqm": 1952
           },
           "twoRoom": {
-            "price": 120712,
+            "price": 121169,
             "pricePerSqm": 1350
           },
           "threeRoom": {
             "price": 143705,
             "pricePerSqm": 1362
           },
-          "totalPricePerSqm": 1351
+          "totalPricePerSqm": 1350
         },
         {
           "name": "Коматевско шосе",
@@ -2815,7 +2798,7 @@
             "price": 149818,
             "pricePerSqm": 1302
           },
-          "totalPricePerSqm": 1312
+          "totalPricePerSqm": 1307
         },
         {
           "name": "Кършияка",
@@ -2825,31 +2808,31 @@
             "pricePerSqm": 1643
           },
           "twoRoom": {
-            "price": 113140,
-            "pricePerSqm": 1630
+            "price": 113172,
+            "pricePerSqm": 1629
           },
           "threeRoom": {
             "price": 165351,
-            "pricePerSqm": 1563
+            "pricePerSqm": 1560
           },
-          "totalPricePerSqm": 1597
+          "totalPricePerSqm": 1599
         },
         {
           "name": "Кючук Париж",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/kyuchuk-parizh",
           "oneRoom": {
-            "price": 59648,
-            "pricePerSqm": 1386
+            "price": 59733,
+            "pricePerSqm": 1397
           },
           "twoRoom": {
-            "price": 105974,
+            "price": 106224,
             "pricePerSqm": 1546
           },
           "threeRoom": {
-            "price": 156505,
-            "pricePerSqm": 1565
+            "price": 156938,
+            "pricePerSqm": 1563
           },
-          "totalPricePerSqm": 1537
+          "totalPricePerSqm": 1535
         },
         {
           "name": "Мараша",
@@ -2859,29 +2842,29 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 155029,
-            "pricePerSqm": 2219
+            "price": 147213,
+            "pricePerSqm": 2210
           },
           "threeRoom": {
-            "price": 180283,
-            "pricePerSqm": 2121
+            "price": 181335,
+            "pricePerSqm": 2081
           },
-          "totalPricePerSqm": 2183
+          "totalPricePerSqm": 2155
         },
         {
           "name": "Младежки Хълм",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/mladezhki-halm",
           "oneRoom": {
-            "price": 80658,
+            "price": 80169,
             "pricePerSqm": 1636
           },
           "twoRoom": {
             "price": 139296,
-            "pricePerSqm": 1988
+            "pricePerSqm": 1971
           },
           "threeRoom": {
-            "price": 186396,
-            "pricePerSqm": 1907
+            "price": 187398,
+            "pricePerSqm": 1909
           },
           "totalPricePerSqm": 1905
         },
@@ -2889,18 +2872,18 @@
           "name": "Остромила",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/ostromila",
           "oneRoom": {
-            "price": 59626,
-            "pricePerSqm": 1427
+            "price": 62382,
+            "pricePerSqm": 1449
           },
           "twoRoom": {
-            "price": 99712,
-            "pricePerSqm": 1393
+            "price": 99447,
+            "pricePerSqm": 1391
           },
           "threeRoom": {
             "price": 143906,
-            "pricePerSqm": 1300
+            "pricePerSqm": 1299
           },
-          "totalPricePerSqm": 1348
+          "totalPricePerSqm": 1346
         },
         {
           "name": "Отдих и култура",
@@ -2911,13 +2894,13 @@
           },
           "twoRoom": {
             "price": 121813,
-            "pricePerSqm": 1690
+            "pricePerSqm": 1715
           },
           "threeRoom": {
             "price": 215052,
             "pricePerSqm": 1536
           },
-          "totalPricePerSqm": 1605
+          "totalPricePerSqm": 1606
         },
         {
           "name": "Пазарджишко шосе",
@@ -2961,14 +2944,14 @@
             "pricePerSqm": 1225
           },
           "twoRoom": {
-            "price": 90035,
+            "price": 90091,
             "pricePerSqm": 1256
           },
           "threeRoom": {
-            "price": 128801,
-            "pricePerSqm": 1226
+            "price": 129429,
+            "pricePerSqm": 1234
           },
-          "totalPricePerSqm": 1252
+          "totalPricePerSqm": 1253
         },
         {
           "name": "Старият град",
@@ -3012,65 +2995,48 @@
             "pricePerSqm": 3000
           },
           "twoRoom": {
-            "price": 123111,
-            "pricePerSqm": 2059
+            "price": 129199,
+            "pricePerSqm": 2103
           },
           "threeRoom": {
-            "price": 195415,
-            "pricePerSqm": 1941
+            "price": 192409,
+            "pricePerSqm": 1937
           },
-          "totalPricePerSqm": 1946
+          "totalPricePerSqm": 1923
         },
         {
           "name": "Тракия",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/trakiya",
           "oneRoom": {
-            "price": 70049,
+            "price": 69598,
             "pricePerSqm": 1865
           },
           "twoRoom": {
             "price": 110234,
-            "pricePerSqm": 1571
+            "pricePerSqm": 1574
           },
           "threeRoom": {
-            "price": 153827,
-            "pricePerSqm": 1493
+            "price": 153576,
+            "pricePerSqm": 1492
           },
-          "totalPricePerSqm": 1536
-        },
-        {
-          "name": "Филипово",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/filipovo",
-          "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "twoRoom": {
-            "price": 100213,
-            "pricePerSqm": 2132
-          },
-          "threeRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "totalPricePerSqm": 2132
+          "totalPricePerSqm": 1535
         },
         {
           "name": "Христо Смирненски",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/hristo-smirnenski",
           "oneRoom": {
             "price": 93122,
-            "pricePerSqm": 2006
+            "pricePerSqm": 1996
           },
           "twoRoom": {
-            "price": 114142,
+            "price": 114117,
             "pricePerSqm": 1550
           },
           "threeRoom": {
-            "price": 159459,
+            "price": 159483,
             "pricePerSqm": 1509
           },
-          "totalPricePerSqm": 1551
+          "totalPricePerSqm": 1550
         },
         {
           "name": "Цариградско шосе",
@@ -3097,48 +3063,48 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 195415,
-            "pricePerSqm": 2137
+            "price": 202931,
+            "pricePerSqm": 2093
           },
           "threeRoom": {
             "price": 146256,
             "pricePerSqm": 1839
           },
-          "totalPricePerSqm": 2024
+          "totalPricePerSqm": 1994
         },
         {
           "name": "Център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/tsentar",
           "oneRoom": {
             "price": 84679,
-            "pricePerSqm": 2338
+            "pricePerSqm": 2296
           },
           "twoRoom": {
-            "price": 158226,
-            "pricePerSqm": 2377
+            "price": 158336,
+            "pricePerSqm": 2367
           },
           "threeRoom": {
-            "price": 230490,
+            "price": 232183,
             "pricePerSqm": 2293
           },
-          "totalPricePerSqm": 2300
+          "totalPricePerSqm": 2297
         },
         {
           "name": "Южен",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-plovdiv/yuzhen",
           "oneRoom": {
-            "price": 60077,
-            "pricePerSqm": 1251
+            "price": 60027,
+            "pricePerSqm": 1250
           },
           "twoRoom": {
-            "price": 97206,
-            "pricePerSqm": 1324
+            "price": 97357,
+            "pricePerSqm": 1329
           },
           "threeRoom": {
             "price": 135287,
-            "pricePerSqm": 1261
+            "pricePerSqm": 1256
           },
-          "totalPricePerSqm": 1301
+          "totalPricePerSqm": 1296
         }
       ]
     },
@@ -3147,10 +3113,10 @@
       "key": "varna",
       "slug": "varna",
       "stats": {
-        "avgPricePerSqm": 2121,
+        "avgPricePerSqm": 2124,
         "medianPricePerSqm": 1993,
         "minPricePerSqm": 1250,
-        "maxPricePerSqm": 3511,
+        "maxPricePerSqm": 3656,
         "neighbourhoodCount": 66
       },
       "neighbourhoods": [
@@ -3163,13 +3129,13 @@
           },
           "twoRoom": {
             "price": 115144,
-            "pricePerSqm": 2767
+            "pricePerSqm": 2754
           },
           "threeRoom": {
             "price": 145309,
             "pricePerSqm": 2283
           },
-          "totalPricePerSqm": 2417
+          "totalPricePerSqm": 2290
         },
         {
           "name": "Аспарухово",
@@ -3179,14 +3145,14 @@
             "pricePerSqm": 2104
           },
           "twoRoom": {
-            "price": 134285,
-            "pricePerSqm": 1670
+            "price": 133784,
+            "pricePerSqm": 1665
           },
           "threeRoom": {
             "price": 160240,
-            "pricePerSqm": 1600
+            "pricePerSqm": 1602
           },
-          "totalPricePerSqm": 1663
+          "totalPricePerSqm": 1654
         },
         {
           "name": "Базар Левски",
@@ -3196,14 +3162,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 190405,
-            "pricePerSqm": 2929
+            "price": 190354,
+            "pricePerSqm": 2863
           },
           "threeRoom": {
-            "price": 207190,
-            "pricePerSqm": 2492
+            "price": 207942,
+            "pricePerSqm": 2479
           },
-          "totalPricePerSqm": 2505
+          "totalPricePerSqm": 2492
         },
         {
           "name": "Бизнес хотел",
@@ -3227,17 +3193,17 @@
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/briz",
           "oneRoom": {
             "price": 103219,
-            "pricePerSqm": 2202
+            "pricePerSqm": 2035
           },
           "twoRoom": {
-            "price": 173368,
-            "pricePerSqm": 2414
+            "price": 173869,
+            "pricePerSqm": 2402
           },
           "threeRoom": {
             "price": 270575,
-            "pricePerSqm": 2386
+            "pricePerSqm": 2373
           },
-          "totalPricePerSqm": 2403
+          "totalPricePerSqm": 2400
         },
         {
           "name": "ВИНС-Червен площад",
@@ -3247,25 +3213,25 @@
             "pricePerSqm": 3000
           },
           "twoRoom": {
-            "price": 185394,
-            "pricePerSqm": 3674
+            "price": 188400,
+            "pricePerSqm": 3904
           },
           "threeRoom": {
-            "price": 265563,
-            "pricePerSqm": 2591
+            "price": 229989,
+            "pricePerSqm": 2550
           },
-          "totalPricePerSqm": 2592
+          "totalPricePerSqm": 2550
         },
         {
           "name": "Виница",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/vinitsa",
           "oneRoom": {
-            "price": 64637,
+            "price": 65138,
             "pricePerSqm": 1618
           },
           "twoRoom": {
-            "price": 115453,
-            "pricePerSqm": 1723
+            "price": 115946,
+            "pricePerSqm": 1731
           },
           "threeRoom": {
             "price": 159339,
@@ -3277,16 +3243,16 @@
           "name": "Владислав Варненчик 1",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/vladislav-varnenchik-1",
           "oneRoom": {
-            "price": 56805,
-            "pricePerSqm": 1579
+            "price": 56715,
+            "pricePerSqm": 1577
           },
           "twoRoom": {
-            "price": 96204,
+            "price": 97196,
             "pricePerSqm": 1503
           },
           "threeRoom": {
             "price": 129275,
-            "pricePerSqm": 1436
+            "pricePerSqm": 1430
           },
           "totalPricePerSqm": 1503
         },
@@ -3303,7 +3269,7 @@
           },
           "threeRoom": {
             "price": 135287,
-            "pricePerSqm": 1358
+            "pricePerSqm": 1391
           },
           "totalPricePerSqm": 1564
         },
@@ -3311,18 +3277,18 @@
           "name": "Възраждане 1",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/vazrazhdane-1",
           "oneRoom": {
-            "price": 81673,
-            "pricePerSqm": 1841
+            "price": 83427,
+            "pricePerSqm": 1820
           },
           "twoRoom": {
-            "price": 120155,
-            "pricePerSqm": 1792
+            "price": 120706,
+            "pricePerSqm": 1793
           },
           "threeRoom": {
             "price": 165351,
-            "pricePerSqm": 1687
+            "pricePerSqm": 1670
           },
-          "totalPricePerSqm": 1725
+          "totalPricePerSqm": 1724
         },
         {
           "name": "Възраждане 2",
@@ -3332,11 +3298,11 @@
             "pricePerSqm": 1744
           },
           "twoRoom": {
-            "price": 123704,
-            "pricePerSqm": 1989
+            "price": 123262,
+            "pricePerSqm": 1915
           },
           "threeRoom": {
-            "price": 173368,
+            "price": 175373,
             "pricePerSqm": 1927
           },
           "totalPricePerSqm": 1905
@@ -3349,11 +3315,11 @@
             "pricePerSqm": 1828
           },
           "twoRoom": {
-            "price": 114718,
-            "pricePerSqm": 1862
+            "price": 114202,
+            "pricePerSqm": 1864
           },
           "threeRoom": {
-            "price": 160240,
+            "price": 156768,
             "pricePerSqm": 1775
           },
           "totalPricePerSqm": 1822
@@ -3367,7 +3333,7 @@
           },
           "twoRoom": {
             "price": 115245,
-            "pricePerSqm": 1645
+            "pricePerSqm": 1654
           },
           "threeRoom": {
             "price": 189402,
@@ -3379,18 +3345,18 @@
           "name": "Галата",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/galata",
           "oneRoom": {
-            "price": 68089,
-            "pricePerSqm": 1912
+            "price": 67132,
+            "pricePerSqm": 1886
           },
           "twoRoom": {
-            "price": 120255,
-            "pricePerSqm": 1729
+            "price": 122711,
+            "pricePerSqm": 1758
           },
           "threeRoom": {
-            "price": 172818,
-            "pricePerSqm": 1721
+            "price": 174872,
+            "pricePerSqm": 1758
           },
-          "totalPricePerSqm": 1731
+          "totalPricePerSqm": 1758
         },
         {
           "name": "Гранд Мол",
@@ -3400,14 +3366,14 @@
             "pricePerSqm": 2346
           },
           "twoRoom": {
-            "price": 129475,
+            "price": 135187,
             "pricePerSqm": 2410
           },
           "threeRoom": {
-            "price": 216961,
+            "price": 216460,
             "pricePerSqm": 2215
           },
-          "totalPricePerSqm": 2277
+          "totalPricePerSqm": 2291
         },
         {
           "name": "Гръцка махала",
@@ -3421,10 +3387,10 @@
             "pricePerSqm": 3216
           },
           "threeRoom": {
-            "price": 289115,
-            "pricePerSqm": 2982
+            "price": 288614,
+            "pricePerSqm": 3062
           },
-          "totalPricePerSqm": 3087
+          "totalPricePerSqm": 3101
         },
         {
           "name": "ЖП Гара",
@@ -3492,7 +3458,7 @@
             "price": 200326,
             "pricePerSqm": 2220
           },
-          "totalPricePerSqm": 2205
+          "totalPricePerSqm": 2209
         },
         {
           "name": "Изгрев",
@@ -3502,11 +3468,11 @@
             "pricePerSqm": 1588
           },
           "twoRoom": {
-            "price": 121458,
-            "pricePerSqm": 1698
+            "price": 121909,
+            "pricePerSqm": 1710
           },
           "threeRoom": {
-            "price": 159840,
+            "price": 159339,
             "pricePerSqm": 1644
           },
           "totalPricePerSqm": 1643
@@ -3515,35 +3481,35 @@
           "name": "Кайсиева градина",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/kaysieva-gradina",
           "oneRoom": {
-            "price": 59371,
-            "pricePerSqm": 1466
+            "price": 60821,
+            "pricePerSqm": 1489
           },
           "twoRoom": {
-            "price": 101320,
-            "pricePerSqm": 1549
+            "price": 101572,
+            "pricePerSqm": 1559
           },
           "threeRoom": {
             "price": 140298,
             "pricePerSqm": 1485
           },
-          "totalPricePerSqm": 1492
+          "totalPricePerSqm": 1494
         },
         {
           "name": "Колхозен пазар",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/kolhozen-pazar",
           "oneRoom": {
             "price": 73155,
-            "pricePerSqm": 1872
+            "pricePerSqm": 1952
           },
           "twoRoom": {
-            "price": 125767,
-            "pricePerSqm": 2003
+            "price": 130176,
+            "pricePerSqm": 2012
           },
           "threeRoom": {
             "price": 180383,
-            "pricePerSqm": 1957
+            "pricePerSqm": 1945
           },
-          "totalPricePerSqm": 1945
+          "totalPricePerSqm": 1947
         },
         {
           "name": "Конфуто",
@@ -3553,7 +3519,7 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 127471,
+            "price": 125717,
             "pricePerSqm": 2033
           },
           "threeRoom": {
@@ -3570,37 +3536,37 @@
             "pricePerSqm": 1737
           },
           "twoRoom": {
-            "price": 137720,
+            "price": 138294,
             "pricePerSqm": 2024
           },
           "threeRoom": {
             "price": 192910,
-            "pricePerSqm": 1994
+            "pricePerSqm": 2014
           },
-          "totalPricePerSqm": 1992
+          "totalPricePerSqm": 1993
         },
         {
           "name": "Левски 2",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/levski-2",
           "oneRoom": {
-            "price": 91153,
-            "pricePerSqm": 1751
+            "price": 92326,
+            "pricePerSqm": 1770
           },
           "twoRoom": {
-            "price": 135262,
-            "pricePerSqm": 1972
+            "price": 135287,
+            "pricePerSqm": 1965
           },
           "threeRoom": {
-            "price": 177717,
+            "price": 177056,
             "pricePerSqm": 1852
           },
-          "totalPricePerSqm": 1941
+          "totalPricePerSqm": 1931
         },
         {
           "name": "Лятно кино Тракия",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/lyatno-kino-trakiya",
           "oneRoom": {
-            "price": 95202,
+            "price": 92697,
             "pricePerSqm": 2624
           },
           "twoRoom": {
@@ -3608,10 +3574,10 @@
             "pricePerSqm": 2356
           },
           "threeRoom": {
-            "price": 206439,
+            "price": 207441,
             "pricePerSqm": 2173
           },
-          "totalPricePerSqm": 2293
+          "totalPricePerSqm": 2302
         },
         {
           "name": "Младост 1",
@@ -3621,14 +3587,14 @@
             "pricePerSqm": 2003
           },
           "twoRoom": {
-            "price": 120245,
+            "price": 120255,
             "pricePerSqm": 1707
           },
           "threeRoom": {
-            "price": 169360,
-            "pricePerSqm": 1833
+            "price": 175272,
+            "pricePerSqm": 1815
           },
-          "totalPricePerSqm": 1754
+          "totalPricePerSqm": 1750
         },
         {
           "name": "Младост 2",
@@ -3638,12 +3604,12 @@
             "pricePerSqm": 1876
           },
           "twoRoom": {
-            "price": 123262,
-            "pricePerSqm": 2076
+            "price": 123913,
+            "pricePerSqm": 2004
           },
           "threeRoom": {
-            "price": 165752,
-            "pricePerSqm": 1938
+            "price": 167255,
+            "pricePerSqm": 1920
           },
           "totalPricePerSqm": 1988
         },
@@ -3655,31 +3621,31 @@
             "pricePerSqm": 2155
           },
           "twoRoom": {
-            "price": 169811,
-            "pricePerSqm": 2605
+            "price": 169360,
+            "pricePerSqm": 2596
           },
           "threeRoom": {
             "price": 230490,
-            "pricePerSqm": 2708
+            "pricePerSqm": 2668
           },
-          "totalPricePerSqm": 2666
+          "totalPricePerSqm": 2631
         },
         {
           "name": "Операта",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/operata",
           "oneRoom": {
-            "price": 99211,
-            "pricePerSqm": 2748
+            "price": 94651,
+            "pricePerSqm": 2628
           },
           "twoRoom": {
             "price": 175373,
             "pricePerSqm": 2514
           },
           "threeRoom": {
-            "price": 268070,
+            "price": 265565,
             "pricePerSqm": 2757
           },
-          "totalPricePerSqm": 2604
+          "totalPricePerSqm": 2585
         },
         {
           "name": "Победа",
@@ -3696,24 +3662,24 @@
             "price": 231712,
             "pricePerSqm": 2510
           },
-          "totalPricePerSqm": 2359
+          "totalPricePerSqm": 2364
         },
         {
           "name": "Погреби",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/pogrebi",
           "oneRoom": {
-            "price": 71401,
-            "pricePerSqm": 1697
+            "price": 70645,
+            "pricePerSqm": 1735
           },
           "twoRoom": {
             "price": 124264,
-            "pricePerSqm": 1905
+            "pricePerSqm": 1904
           },
           "threeRoom": {
-            "price": 173368,
-            "pricePerSqm": 1855
+            "price": 175373,
+            "pricePerSqm": 1830
           },
-          "totalPricePerSqm": 1853
+          "totalPricePerSqm": 1844
         },
         {
           "name": "Свети Никола",
@@ -3723,14 +3689,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 247827,
-            "pricePerSqm": 2650
+            "price": 270174,
+            "pricePerSqm": 2727
           },
           "threeRoom": {
-            "price": 309658,
-            "pricePerSqm": 2169
+            "price": 329926,
+            "pricePerSqm": 2174
           },
-          "totalPricePerSqm": 2356
+          "totalPricePerSqm": 2480
         },
         {
           "name": "Спортна зала",
@@ -3741,13 +3707,13 @@
           },
           "twoRoom": {
             "price": 185394,
-            "pricePerSqm": 2907
+            "pricePerSqm": 2505
           },
           "threeRoom": {
-            "price": 200426,
-            "pricePerSqm": 2764
+            "price": 214957,
+            "pricePerSqm": 2869
           },
-          "totalPricePerSqm": 2688
+          "totalPricePerSqm": 2638
         },
         {
           "name": "Стадион Спартак",
@@ -3779,16 +3745,16 @@
           },
           "threeRoom": {
             "price": 175373,
-            "pricePerSqm": 2156
+            "pricePerSqm": 2147
           },
-          "totalPricePerSqm": 2135
+          "totalPricePerSqm": 2122
         },
         {
           "name": "Фестивален комплекс",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/festivalen-kompleks",
           "oneRoom": {
-            "price": 45095,
-            "pricePerSqm": 3468
+            "price": null,
+            "pricePerSqm": null
           },
           "twoRoom": {
             "price": 230390,
@@ -3796,7 +3762,7 @@
           },
           "threeRoom": {
             "price": 330703,
-            "pricePerSqm": 3313
+            "pricePerSqm": 3456
           },
           "totalPricePerSqm": 3307
         },
@@ -3804,16 +3770,16 @@
           "name": "ХЕИ",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/hei",
           "oneRoom": {
-            "price": 77159,
-            "pricePerSqm": 2456
+            "price": 78166,
+            "pricePerSqm": 2672
           },
           "twoRoom": {
-            "price": 139196,
-            "pricePerSqm": 2159
+            "price": 140298,
+            "pricePerSqm": 2157
           },
           "threeRoom": {
-            "price": 184893,
-            "pricePerSqm": 2080
+            "price": 185394,
+            "pricePerSqm": 2107
           },
           "totalPricePerSqm": 2155
         },
@@ -3826,20 +3792,20 @@
           },
           "twoRoom": {
             "price": 103219,
-            "pricePerSqm": 1490
+            "pricePerSqm": 1514
           },
           "threeRoom": {
-            "price": 163347,
-            "pricePerSqm": 1393
+            "price": 159288,
+            "pricePerSqm": 1400
           },
-          "totalPricePerSqm": 1484
+          "totalPricePerSqm": 1503
         },
         {
           "name": "Цветен квартал",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/tsveten-kvartal",
           "oneRoom": {
-            "price": 108230,
-            "pricePerSqm": 1954
+            "price": 108225,
+            "pricePerSqm": 2033
           },
           "twoRoom": {
             "price": 130266,
@@ -3847,9 +3813,9 @@
           },
           "threeRoom": {
             "price": 184392,
-            "pricePerSqm": 1893
+            "pricePerSqm": 1900
           },
-          "totalPricePerSqm": 1935
+          "totalPricePerSqm": 1945
         },
         {
           "name": "Централна поща",
@@ -3859,14 +3825,14 @@
             "pricePerSqm": 1789
           },
           "twoRoom": {
-            "price": 200426,
-            "pricePerSqm": 2698
+            "price": 215458,
+            "pricePerSqm": 2879
           },
           "threeRoom": {
             "price": 278592,
             "pricePerSqm": 2603
           },
-          "totalPricePerSqm": 2504
+          "totalPricePerSqm": 2505
         },
         {
           "name": "Център",
@@ -3876,14 +3842,14 @@
             "pricePerSqm": 2623
           },
           "twoRoom": {
-            "price": 177377,
-            "pricePerSqm": 2662
+            "price": 180383,
+            "pricePerSqm": 2690
           },
           "threeRoom": {
-            "price": 280596,
-            "pricePerSqm": 2818
+            "price": 289115,
+            "pricePerSqm": 2900
           },
-          "totalPricePerSqm": 2662
+          "totalPricePerSqm": 2686
         },
         {
           "name": "Чайка",
@@ -3893,14 +3859,14 @@
             "pricePerSqm": 2846
           },
           "twoRoom": {
-            "price": 181385,
+            "price": 177377,
             "pricePerSqm": 3086
           },
           "threeRoom": {
-            "price": 260554,
-            "pricePerSqm": 2839
+            "price": 260053,
+            "pricePerSqm": 2824
           },
-          "totalPricePerSqm": 2818
+          "totalPricePerSqm": 2810
         },
         {
           "name": "Чаталджа",
@@ -3910,14 +3876,14 @@
             "pricePerSqm": 2638
           },
           "twoRoom": {
-            "price": 190304,
-            "pricePerSqm": 3170
+            "price": 189803,
+            "pricePerSqm": 3123
           },
           "threeRoom": {
-            "price": 250482,
+            "price": 265464,
             "pricePerSqm": 2723
           },
-          "totalPricePerSqm": 2753
+          "totalPricePerSqm": 2738
         },
         {
           "name": "в.з.Виница - север",
@@ -3941,34 +3907,34 @@
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/k-k-zlatni-pyasatsi",
           "oneRoom": {
             "price": 78126,
-            "pricePerSqm": 1721
+            "pricePerSqm": 1699
           },
           "twoRoom": {
             "price": 115245,
-            "pricePerSqm": 1560
+            "pricePerSqm": 1563
           },
           "threeRoom": {
             "price": 198422,
             "pricePerSqm": 1807
           },
-          "totalPricePerSqm": 1608
+          "totalPricePerSqm": 1606
         },
         {
           "name": "к.к. Св.Св. Константин и Елена",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/k-k-sv-sv-konstantin-i-elena",
           "oneRoom": {
-            "price": 105222,
-            "pricePerSqm": 2628
+            "price": 105223,
+            "pricePerSqm": 2659
           },
           "twoRoom": {
-            "price": 204104,
-            "pricePerSqm": 2980
+            "price": 203432,
+            "pricePerSqm": 3004
           },
           "threeRoom": {
-            "price": 300639,
-            "pricePerSqm": 2869
+            "price": 299637,
+            "pricePerSqm": 2863
           },
-          "totalPricePerSqm": 2950
+          "totalPricePerSqm": 2964
         },
         {
           "name": "к.к. Слънчев ден",
@@ -3979,7 +3945,7 @@
           },
           "twoRoom": {
             "price": 130277,
-            "pricePerSqm": 1812
+            "pricePerSqm": 1809
           },
           "threeRoom": {
             "price": 365778,
@@ -3991,18 +3957,18 @@
           "name": "к.к. Чайка",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-varna/k-k-chayka",
           "oneRoom": {
-            "price": 68981,
-            "pricePerSqm": 2552
+            "price": 67232,
+            "pricePerSqm": 2502
           },
           "twoRoom": {
-            "price": 138795,
-            "pricePerSqm": 2011
+            "price": 139797,
+            "pricePerSqm": 2023
           },
           "threeRoom": {
-            "price": 223976,
-            "pricePerSqm": 2058
+            "price": 224219,
+            "pricePerSqm": 2060
           },
-          "totalPricePerSqm": 2081
+          "totalPricePerSqm": 2099
         },
         {
           "name": "м-т Акчелар",
@@ -4013,13 +3979,13 @@
           },
           "twoRoom": {
             "price": 163347,
-            "pricePerSqm": 2005
+            "pricePerSqm": 2003
           },
           "threeRoom": {
             "price": 203608,
             "pricePerSqm": 1747
           },
-          "totalPricePerSqm": 1940
+          "totalPricePerSqm": 1931
         },
         {
           "name": "м-т Ален мак",
@@ -4030,13 +3996,13 @@
           },
           "twoRoom": {
             "price": 124264,
-            "pricePerSqm": 1792
+            "pricePerSqm": 1815
           },
           "threeRoom": {
-            "price": 216535,
-            "pricePerSqm": 1847
+            "price": 217612,
+            "pricePerSqm": 1859
           },
-          "totalPricePerSqm": 1827
+          "totalPricePerSqm": 1846
         },
         {
           "name": "м-т Боклук Тарла",
@@ -4080,14 +4046,14 @@
             "pricePerSqm": 2691
           },
           "twoRoom": {
-            "price": 135187,
-            "pricePerSqm": 1877
+            "price": 144764,
+            "pricePerSqm": 1911
           },
           "threeRoom": {
-            "price": 205437,
-            "pricePerSqm": 1994
+            "price": 207291,
+            "pricePerSqm": 2155
           },
-          "totalPricePerSqm": 1905
+          "totalPricePerSqm": 1961
         },
         {
           "name": "м-т Добрева чешма",
@@ -4114,14 +4080,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 142292,
-            "pricePerSqm": 1937
+            "price": 139291,
+            "pricePerSqm": 1924
           },
           "threeRoom": {
-            "price": 205437,
-            "pricePerSqm": 2040
+            "price": 209445,
+            "pricePerSqm": 2049
           },
-          "totalPricePerSqm": 1904
+          "totalPricePerSqm": 1908
         },
         {
           "name": "м-т Евксиноград",
@@ -4138,7 +4104,7 @@
             "price": 275586,
             "pricePerSqm": 2751
           },
-          "totalPricePerSqm": 2733
+          "totalPricePerSqm": 2737
         },
         {
           "name": "м-т Зеленика",
@@ -4148,14 +4114,14 @@
             "pricePerSqm": 1663
           },
           "twoRoom": {
-            "price": 135287,
-            "pricePerSqm": 1574
+            "price": 130276,
+            "pricePerSqm": 1646
           },
           "threeRoom": {
             "price": 226982,
             "pricePerSqm": 2670
           },
-          "totalPricePerSqm": 1784
+          "totalPricePerSqm": 1800
         },
         {
           "name": "м-т Манастирски рид",
@@ -4216,14 +4182,14 @@
             "pricePerSqm": 1255
           },
           "twoRoom": {
-            "price": 114355,
-            "pricePerSqm": 1866
+            "price": 115144,
+            "pricePerSqm": 1870
           },
           "threeRoom": {
-            "price": 161230,
-            "pricePerSqm": 1798
+            "price": 160240,
+            "pricePerSqm": 1810
           },
-          "totalPricePerSqm": 1812
+          "totalPricePerSqm": 1831
         },
         {
           "name": "м-т Салтанат",
@@ -4233,14 +4199,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 249530,
-            "pricePerSqm": 3724
+            "price": 372793,
+            "pricePerSqm": 4270
           },
           "threeRoom": {
             "price": 350746,
             "pricePerSqm": 2063
           },
-          "totalPricePerSqm": 3511
+          "totalPricePerSqm": 3656
         },
         {
           "name": "м-т Сотира",
@@ -4283,11 +4249,11 @@
       "key": "burgas",
       "slug": "burgas",
       "stats": {
-        "avgPricePerSqm": 1635,
-        "medianPricePerSqm": 1644,
+        "avgPricePerSqm": 1642,
+        "medianPricePerSqm": 1653,
         "minPricePerSqm": 737,
-        "maxPricePerSqm": 2613,
-        "neighbourhoodCount": 26
+        "maxPricePerSqm": 2609,
+        "neighbourhoodCount": 25
       },
       "neighbourhoods": [
         {
@@ -4328,18 +4294,18 @@
           "name": "Братя Миладинови",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/bratya-miladinovi",
           "oneRoom": {
-            "price": 91220,
-            "pricePerSqm": 1803
+            "price": 91824,
+            "pricePerSqm": 1807
           },
           "twoRoom": {
-            "price": 133162,
-            "pricePerSqm": 1913
+            "price": 133974,
+            "pricePerSqm": 1911
           },
           "threeRoom": {
-            "price": 194778,
-            "pricePerSqm": 2002
+            "price": 177483,
+            "pricePerSqm": 1977
           },
-          "totalPricePerSqm": 1969
+          "totalPricePerSqm": 1927
         },
         {
           "name": "Ветрен",
@@ -4349,12 +4315,12 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 170312,
+            "price": 170262,
             "pricePerSqm": 1653
           },
           "threeRoom": {
-            "price": 170262,
-            "pricePerSqm": 1653
+            "price": null,
+            "pricePerSqm": null
           },
           "totalPricePerSqm": 1653
         },
@@ -4362,35 +4328,18 @@
           "name": "Възраждане",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/vazrazhdane",
           "oneRoom": {
-            "price": 65038,
+            "price": 72654,
             "pricePerSqm": 2056
           },
           "twoRoom": {
             "price": 153326,
-            "pricePerSqm": 2117
+            "pricePerSqm": 2124
           },
           "threeRoom": {
-            "price": 183891,
-            "pricePerSqm": 2029
+            "price": 180383,
+            "pricePerSqm": 2010
           },
-          "totalPricePerSqm": 2078
-        },
-        {
-          "name": "Горно Езерово",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/gorno-ezerovo",
-          "oneRoom": {
-            "price": 55117,
-            "pricePerSqm": 1489
-          },
-          "twoRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "threeRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "totalPricePerSqm": 1489
+          "totalPricePerSqm": 2082
         },
         {
           "name": "Долно Езерово",
@@ -4400,28 +4349,28 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 80362,
-            "pricePerSqm": 1703
+            "price": 94797,
+            "pricePerSqm": 1579
           },
           "threeRoom": {
             "price": 100124,
             "pricePerSqm": 1206
           },
-          "totalPricePerSqm": 1330
+          "totalPricePerSqm": 1275
         },
         {
           "name": "Зорница",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/zornitsa",
           "oneRoom": {
-            "price": 72654,
+            "price": 72404,
             "pricePerSqm": 2186
           },
           "twoRoom": {
-            "price": 149317,
-            "pricePerSqm": 2280
+            "price": 147255,
+            "pricePerSqm": 2240
           },
           "threeRoom": {
-            "price": 234498,
+            "price": 229488,
             "pricePerSqm": 2110
           },
           "totalPricePerSqm": 2228
@@ -4430,18 +4379,18 @@
           "name": "Изгрев",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/izgrev",
           "oneRoom": {
-            "price": 80521,
-            "pricePerSqm": 1895
+            "price": 77965,
+            "pricePerSqm": 1813
           },
           "twoRoom": {
-            "price": 140238,
-            "pricePerSqm": 1942
+            "price": 140298,
+            "pricePerSqm": 1935
           },
           "threeRoom": {
-            "price": 187460,
-            "pricePerSqm": 1887
+            "price": 190405,
+            "pricePerSqm": 1890
           },
-          "totalPricePerSqm": 1909
+          "totalPricePerSqm": 1901
         },
         {
           "name": "Крайморие",
@@ -4451,14 +4400,14 @@
             "pricePerSqm": 1908
           },
           "twoRoom": {
-            "price": 110234,
-            "pricePerSqm": 1803
+            "price": 109039,
+            "pricePerSqm": 1694
           },
           "threeRoom": {
-            "price": 225479,
-            "pricePerSqm": 1969
+            "price": 252172,
+            "pricePerSqm": 2005
           },
-          "totalPricePerSqm": 1833
+          "totalPricePerSqm": 1908
         },
         {
           "name": "Лазур",
@@ -4468,65 +4417,65 @@
             "pricePerSqm": 1936
           },
           "twoRoom": {
-            "price": 180383,
-            "pricePerSqm": 2654
+            "price": 177377,
+            "pricePerSqm": 2614
           },
           "threeRoom": {
-            "price": 245021,
-            "pricePerSqm": 2513
+            "price": 245522,
+            "pricePerSqm": 2529
           },
-          "totalPricePerSqm": 2613
+          "totalPricePerSqm": 2609
         },
         {
           "name": "Мадика",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/madika",
           "oneRoom": {
             "price": 78416,
-            "pricePerSqm": 1822
+            "pricePerSqm": 1835
           },
           "twoRoom": {
-            "price": 115808,
+            "price": 111181,
             "pricePerSqm": 1681
           },
           "threeRoom": {
-            "price": 151142,
-            "pricePerSqm": 1498
+            "price": 153206,
+            "pricePerSqm": 1500
           },
-          "totalPricePerSqm": 1634
+          "totalPricePerSqm": 1647
         },
         {
           "name": "Меден рудник - зона А",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/meden-rudnik-zona-a",
           "oneRoom": {
-            "price": 43843,
-            "pricePerSqm": 1344
+            "price": 59125,
+            "pricePerSqm": 1479
           },
           "twoRoom": {
-            "price": 93999,
+            "price": 96455,
             "pricePerSqm": 1464
           },
           "threeRoom": {
-            "price": 119253,
-            "pricePerSqm": 1274
+            "price": 120255,
+            "pricePerSqm": 1322
           },
-          "totalPricePerSqm": 1337
+          "totalPricePerSqm": 1444
         },
         {
           "name": "Меден рудник - зона Б",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/meden-rudnik-zona-b",
           "oneRoom": {
-            "price": 65138,
-            "pricePerSqm": 1474
+            "price": null,
+            "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 93999,
-            "pricePerSqm": 1550
+            "price": 94551,
+            "pricePerSqm": 1484
           },
           "threeRoom": {
-            "price": 120255,
-            "pricePerSqm": 1363
+            "price": 122260,
+            "pricePerSqm": 1344
           },
-          "totalPricePerSqm": 1440
+          "totalPricePerSqm": 1427
         },
         {
           "name": "Меден рудник - зона В",
@@ -4537,11 +4486,11 @@
           },
           "twoRoom": {
             "price": 85181,
-            "pricePerSqm": 1264
+            "pricePerSqm": 1270
           },
           "threeRoom": {
-            "price": 117441,
-            "pricePerSqm": 1140
+            "price": 119253,
+            "pricePerSqm": 1151
           },
           "totalPricePerSqm": 1199
         },
@@ -4566,18 +4515,18 @@
           "name": "Меден рудник - зона Д",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/meden-rudnik-zona-d",
           "oneRoom": {
-            "price": 44975,
+            "price": 46388,
             "pricePerSqm": 1189
           },
           "twoRoom": {
-            "price": 76111,
-            "pricePerSqm": 1112
+            "price": 76061,
+            "pricePerSqm": 1102
           },
           "threeRoom": {
             "price": 107909,
             "pricePerSqm": 1059
           },
-          "totalPricePerSqm": 1104
+          "totalPricePerSqm": 1102
         },
         {
           "name": "Пети километър",
@@ -4635,15 +4584,15 @@
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/sarafovo",
           "oneRoom": {
             "price": 72153,
-            "pricePerSqm": 1836
+            "pricePerSqm": 1819
           },
           "twoRoom": {
-            "price": 114643,
+            "price": 113541,
             "pricePerSqm": 1886
           },
           "threeRoom": {
-            "price": 198422,
-            "pricePerSqm": 1867
+            "price": 197420,
+            "pricePerSqm": 1870
           },
           "totalPricePerSqm": 1850
         },
@@ -4651,52 +4600,52 @@
           "name": "Славейков",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/slaveykov",
           "oneRoom": {
-            "price": 83678,
-            "pricePerSqm": 2025
+            "price": 82124,
+            "pricePerSqm": 1959
           },
           "twoRoom": {
-            "price": 133283,
-            "pricePerSqm": 2087
+            "price": 130277,
+            "pricePerSqm": 2003
           },
           "threeRoom": {
-            "price": 179572,
-            "pricePerSqm": 2096
+            "price": 182388,
+            "pricePerSqm": 2012
           },
-          "totalPricePerSqm": 2046
+          "totalPricePerSqm": 1984
         },
         {
           "name": "Хоризонт",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/horizont",
           "oneRoom": {
             "price": 71817,
-            "pricePerSqm": 1583
+            "pricePerSqm": 1566
           },
           "twoRoom": {
-            "price": 104501,
-            "pricePerSqm": 1543
+            "price": 105724,
+            "pricePerSqm": 1544
           },
           "threeRoom": {
             "price": 146479,
-            "pricePerSqm": 1556
+            "pricePerSqm": 1569
           },
-          "totalPricePerSqm": 1549
+          "totalPricePerSqm": 1550
         },
         {
           "name": "Център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-burgas/tsentar",
           "oneRoom": {
-            "price": 85181,
-            "pricePerSqm": 2906
+            "price": 91619,
+            "pricePerSqm": 2952
           },
           "twoRoom": {
-            "price": 199324,
-            "pricePerSqm": 2755
+            "price": 197369,
+            "pricePerSqm": 2689
           },
           "threeRoom": {
             "price": 250533,
-            "pricePerSqm": 2637
+            "pricePerSqm": 2760
           },
-          "totalPricePerSqm": 2605
+          "totalPricePerSqm": 2598
         },
         {
           "name": "Черно море",
@@ -4706,11 +4655,11 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 55117,
-            "pricePerSqm": 715
+            "price": null,
+            "pricePerSqm": null
           },
           "threeRoom": {
-            "price": 125567,
+            "price": 129976,
             "pricePerSqm": 1207
           },
           "totalPricePerSqm": 1207
@@ -4739,11 +4688,11 @@
       "key": "ruse",
       "slug": "ruse",
       "stats": {
-        "avgPricePerSqm": 1299,
+        "avgPricePerSqm": 1312,
         "medianPricePerSqm": 1302,
         "minPricePerSqm": 668,
-        "maxPricePerSqm": 1822,
-        "neighbourhoodCount": 27
+        "maxPricePerSqm": 1823,
+        "neighbourhoodCount": 25
       },
       "neighbourhoods": [
         {
@@ -4767,18 +4716,18 @@
           "name": "Възраждане",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/vazrazhdane",
           "oneRoom": {
-            "price": 77063,
-            "pricePerSqm": 1893
+            "price": 84630,
+            "pricePerSqm": 2002
           },
           "twoRoom": {
-            "price": 117249,
-            "pricePerSqm": 1628
+            "price": 119704,
+            "pricePerSqm": 1647
           },
           "threeRoom": {
             "price": 135287,
-            "pricePerSqm": 1685
+            "pricePerSqm": 1730
           },
-          "totalPricePerSqm": 1663
+          "totalPricePerSqm": 1673
         },
         {
           "name": "ДЗС",
@@ -4801,16 +4750,16 @@
           "name": "Дружба 1",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/druzhba-1",
           "oneRoom": {
-            "price": 56820,
-            "pricePerSqm": 1354
+            "price": 56770,
+            "pricePerSqm": 1345
           },
           "twoRoom": {
-            "price": 91795,
-            "pricePerSqm": 1537
+            "price": 91820,
+            "pricePerSqm": 1560
           },
           "threeRoom": {
-            "price": 149768,
-            "pricePerSqm": 1374
+            "price": 120706,
+            "pricePerSqm": 1123
           },
           "totalPricePerSqm": 1411
         },
@@ -4823,13 +4772,13 @@
           },
           "twoRoom": {
             "price": 69147,
-            "pricePerSqm": 1164
+            "pricePerSqm": 1141
           },
           "threeRoom": {
-            "price": 90191,
+            "price": 89690,
             "pricePerSqm": 981
           },
-          "totalPricePerSqm": 1079
+          "totalPricePerSqm": 1108
         },
         {
           "name": "Дружба 3",
@@ -4839,31 +4788,14 @@
             "pricePerSqm": 1248
           },
           "twoRoom": {
-            "price": 81486,
-            "pricePerSqm": 1300
+            "price": 82174,
+            "pricePerSqm": 1303
           },
           "threeRoom": {
-            "price": 128899,
-            "pricePerSqm": 1314
+            "price": 128773,
+            "pricePerSqm": 1352
           },
-          "totalPricePerSqm": 1301
-        },
-        {
-          "name": "Захарна фабрика",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/zaharna-fabrika",
-          "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "twoRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "threeRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "totalPricePerSqm": 1202
+          "totalPricePerSqm": 1302
         },
         {
           "name": "Здравец",
@@ -4887,15 +4819,15 @@
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/zdravets-iztok",
           "oneRoom": {
             "price": 60127,
-            "pricePerSqm": 1238
+            "pricePerSqm": 1197
           },
           "twoRoom": {
             "price": 87686,
             "pricePerSqm": 1252
           },
           "threeRoom": {
-            "price": 118251,
-            "pricePerSqm": 1240
+            "price": 123212,
+            "pricePerSqm": 1233
           },
           "totalPricePerSqm": 1252
         },
@@ -4911,10 +4843,10 @@
             "pricePerSqm": 1656
           },
           "threeRoom": {
-            "price": 195415,
-            "pricePerSqm": 2057
+            "price": null,
+            "pricePerSqm": null
           },
-          "totalPricePerSqm": 1460
+          "totalPricePerSqm": 1392
         },
         {
           "name": "Здравец Север 2",
@@ -4959,11 +4891,11 @@
           },
           "twoRoom": {
             "price": 72153,
-            "pricePerSqm": 1282
+            "pricePerSqm": 1212
           },
           "threeRoom": {
-            "price": 114192,
-            "pricePerSqm": 1500
+            "price": 143204,
+            "pricePerSqm": 1935
           },
           "totalPricePerSqm": 1217
         },
@@ -4996,17 +4928,17 @@
             "pricePerSqm": 1347
           },
           "threeRoom": {
-            "price": 157835,
-            "pricePerSqm": 1707
+            "price": 150319,
+            "pricePerSqm": 1688
           },
-          "totalPricePerSqm": 1497
+          "totalPricePerSqm": 1466
         },
         {
           "name": "Родина 2",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/rodina-2",
           "oneRoom": {
-            "price": 75159,
-            "pricePerSqm": 1833
+            "price": 73656,
+            "pricePerSqm": 1759
           },
           "twoRoom": {
             "price": 84078,
@@ -5016,7 +4948,7 @@
             "price": 149317,
             "pricePerSqm": 1435
           },
-          "totalPricePerSqm": 1478
+          "totalPricePerSqm": 1456
         },
         {
           "name": "Родина 3",
@@ -5036,23 +4968,6 @@
           "totalPricePerSqm": 1040
         },
         {
-          "name": "Тракцията",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/traktsiyata",
-          "oneRoom": {
-            "price": 33872,
-            "pricePerSqm": 806
-          },
-          "twoRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "threeRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "totalPricePerSqm": 806
-        },
-        {
           "name": "Хъшове",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/hashove",
           "oneRoom": {
@@ -5064,10 +4979,10 @@
             "pricePerSqm": 1862
           },
           "threeRoom": {
-            "price": 161744,
-            "pricePerSqm": 1631
+            "price": 160240,
+            "pricePerSqm": 1628
           },
-          "totalPricePerSqm": 1688
+          "totalPricePerSqm": 1670
         },
         {
           "name": "Цветница",
@@ -5077,14 +4992,14 @@
             "pricePerSqm": 1252
           },
           "twoRoom": {
-            "price": 80170,
-            "pricePerSqm": 1799
+            "price": 79669,
+            "pricePerSqm": 1701
           },
           "threeRoom": {
             "price": 101215,
             "pricePerSqm": 1247
           },
-          "totalPricePerSqm": 1442
+          "totalPricePerSqm": 1290
         },
         {
           "name": "Централен кооп. пазар",
@@ -5111,11 +5026,11 @@
             "pricePerSqm": 1522
           },
           "twoRoom": {
-            "price": 103069,
+            "price": 102918,
             "pricePerSqm": 1302
           },
           "threeRoom": {
-            "price": 146561,
+            "price": 147213,
             "pricePerSqm": 1302
           },
           "totalPricePerSqm": 1302
@@ -5128,48 +5043,48 @@
             "pricePerSqm": 1823
           },
           "twoRoom": {
-            "price": 122260,
-            "pricePerSqm": 1858
+            "price": 120255,
+            "pricePerSqm": 1857
           },
           "threeRoom": {
-            "price": 179582,
+            "price": 180383,
             "pricePerSqm": 1853
           },
-          "totalPricePerSqm": 1822
+          "totalPricePerSqm": 1823
         },
         {
           "name": "Чародейка - Север",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/charodeyka-sever",
           "oneRoom": {
-            "price": 52109,
-            "pricePerSqm": 1302
+            "price": 50607,
+            "pricePerSqm": 1196
           },
           "twoRoom": {
-            "price": 67132,
-            "pricePerSqm": 1082
+            "price": 66887,
+            "pricePerSqm": 1078
           },
           "threeRoom": {
-            "price": 100463,
-            "pricePerSqm": 1028
+            "price": 103219,
+            "pricePerSqm": 1002
           },
-          "totalPricePerSqm": 1078
+          "totalPricePerSqm": 1074
         },
         {
           "name": "Чародейка - Юг",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-ruse/charodeyka-yug",
           "oneRoom": {
-            "price": 51053,
-            "pricePerSqm": 1215
+            "price": 51103,
+            "pricePerSqm": 1216
           },
           "twoRoom": {
-            "price": 74045,
+            "price": 72153,
             "pricePerSqm": 1146
           },
           "threeRoom": {
-            "price": 103119,
-            "pricePerSqm": 1096
+            "price": 100112,
+            "pricePerSqm": 1041
           },
-          "totalPricePerSqm": 1097
+          "totalPricePerSqm": 1082
         },
         {
           "name": "Широк център",
@@ -5180,11 +5095,11 @@
           },
           "twoRoom": {
             "price": 113441,
-            "pricePerSqm": 1565
+            "pricePerSqm": 1535
           },
           "threeRoom": {
-            "price": 143294,
-            "pricePerSqm": 1446
+            "price": 143750,
+            "pricePerSqm": 1441
           },
           "totalPricePerSqm": 1459
         },
@@ -5212,11 +5127,11 @@
       "key": "stara-zagora",
       "slug": "stara-zagora",
       "stats": {
-        "avgPricePerSqm": 1357,
-        "medianPricePerSqm": 1394,
-        "minPricePerSqm": 552,
+        "avgPricePerSqm": 1391,
+        "medianPricePerSqm": 1438,
+        "minPricePerSqm": 959,
         "maxPricePerSqm": 1962,
-        "neighbourhoodCount": 26
+        "neighbourhoodCount": 25
       },
       "neighbourhoods": [
         {
@@ -5227,14 +5142,14 @@
             "pricePerSqm": 1443
           },
           "twoRoom": {
-            "price": 103169,
-            "pricePerSqm": 1324
+            "price": 104121,
+            "pricePerSqm": 1325
           },
           "threeRoom": {
             "price": 158336,
-            "pricePerSqm": 1759
+            "pricePerSqm": 1769
           },
-          "totalPricePerSqm": 1505
+          "totalPricePerSqm": 1507
         },
         {
           "name": "Била",
@@ -5248,10 +5163,10 @@
             "pricePerSqm": 1438
           },
           "threeRoom": {
-            "price": 157334,
-            "pricePerSqm": 1531
+            "price": 165351,
+            "pricePerSqm": 1543
           },
-          "totalPricePerSqm": 1437
+          "totalPricePerSqm": 1438
         },
         {
           "name": "Железник - изток",
@@ -5266,9 +5181,9 @@
           },
           "threeRoom": {
             "price": 135287,
-            "pricePerSqm": 1259
+            "pricePerSqm": 1297
           },
-          "totalPricePerSqm": 1297
+          "totalPricePerSqm": 1299
         },
         {
           "name": "Железник - център",
@@ -5278,14 +5193,14 @@
             "pricePerSqm": 1232
           },
           "twoRoom": {
-            "price": 79619,
+            "price": 80621,
             "pricePerSqm": 1046
           },
           "threeRoom": {
-            "price": 111737,
+            "price": 112238,
             "pricePerSqm": 1002
           },
-          "totalPricePerSqm": 1023
+          "totalPricePerSqm": 1031
         },
         {
           "name": "Загорка",
@@ -5295,14 +5210,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 104721,
-            "pricePerSqm": 1401
+            "price": 106476,
+            "pricePerSqm": 1598
           },
           "threeRoom": {
             "price": 200425,
             "pricePerSqm": 1873
           },
-          "totalPricePerSqm": 1492
+          "totalPricePerSqm": 1615
         },
         {
           "name": "Зора",
@@ -5312,31 +5227,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 65138,
+            "price": 57121,
             "pricePerSqm": 1293
           },
           "threeRoom": {
             "price": 80170,
             "pricePerSqm": 1169
           },
-          "totalPricePerSqm": 1236
-        },
-        {
-          "name": "Индустриална зона - изток",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-stara-zagora/industrialna-zona-iztok",
-          "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "twoRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "threeRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "totalPricePerSqm": 552
+          "totalPricePerSqm": 1256
         },
         {
           "name": "Казански",
@@ -5346,8 +5244,8 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 108099,
-            "pricePerSqm": 1627
+            "price": 114443,
+            "pricePerSqm": 1644
           },
           "threeRoom": {
             "price": 148315,
@@ -5367,10 +5265,10 @@
             "pricePerSqm": 1542
           },
           "threeRoom": {
-            "price": 161343,
-            "pricePerSqm": 1572
+            "price": 166353,
+            "pricePerSqm": 1573
           },
-          "totalPricePerSqm": 1557
+          "totalPricePerSqm": 1571
         },
         {
           "name": "Кольо Ганчев",
@@ -5431,14 +5329,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 78466,
-            "pricePerSqm": 1335
+            "price": 93799,
+            "pricePerSqm": 1202
           },
           "threeRoom": {
             "price": 109232,
             "pricePerSqm": 1002
           },
-          "totalPricePerSqm": 1202
+          "totalPricePerSqm": 1106
         },
         {
           "name": "Никола Петков",
@@ -5469,10 +5367,10 @@
             "pricePerSqm": 1242
           },
           "threeRoom": {
-            "price": 122761,
-            "pricePerSqm": 1207
+            "price": 120255,
+            "pricePerSqm": 1206
           },
-          "totalPricePerSqm": 1230
+          "totalPricePerSqm": 1209
         },
         {
           "name": "Операта",
@@ -5500,13 +5398,13 @@
           },
           "twoRoom": {
             "price": 108108,
-            "pricePerSqm": 1378
+            "pricePerSqm": 1354
           },
           "threeRoom": {
-            "price": 122260,
-            "pricePerSqm": 1539
+            "price": 122761,
+            "pricePerSqm": 1537
           },
-          "totalPricePerSqm": 1500
+          "totalPricePerSqm": 1501
         },
         {
           "name": "Ремиза",
@@ -5520,10 +5418,10 @@
             "pricePerSqm": 1580
           },
           "threeRoom": {
-            "price": 136284,
-            "pricePerSqm": 1662
+            "price": 142302,
+            "pricePerSqm": 1655
           },
-          "totalPricePerSqm": 1589
+          "totalPricePerSqm": 1597
         },
         {
           "name": "Самара 1",
@@ -5571,7 +5469,7 @@
             "pricePerSqm": 1207
           },
           "threeRoom": {
-            "price": 120255,
+            "price": 121676,
             "pricePerSqm": 1247
           },
           "totalPricePerSqm": 1220
@@ -5601,14 +5499,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 74658,
-            "pricePerSqm": 1202
+            "price": 74157,
+            "pricePerSqm": 1196
           },
           "threeRoom": {
             "price": 95848,
             "pricePerSqm": 950
           },
-          "totalPricePerSqm": 963
+          "totalPricePerSqm": 959
         },
         {
           "name": "Три чучура - център",
@@ -5618,14 +5516,14 @@
             "pricePerSqm": 1157
           },
           "twoRoom": {
-            "price": 83678,
-            "pricePerSqm": 1160
+            "price": 82625,
+            "pricePerSqm": 1152
           },
           "threeRoom": {
-            "price": 109182,
-            "pricePerSqm": 1264
+            "price": 100112,
+            "pricePerSqm": 1252
           },
-          "totalPricePerSqm": 1206
+          "totalPricePerSqm": 1197
         },
         {
           "name": "Три чучура - юг",
@@ -5652,14 +5550,14 @@
             "pricePerSqm": 1513
           },
           "twoRoom": {
-            "price": 102217,
+            "price": 102718,
             "pricePerSqm": 1564
           },
           "threeRoom": {
-            "price": 143805,
-            "pricePerSqm": 1520
+            "price": 144056,
+            "pricePerSqm": 1516
           },
-          "totalPricePerSqm": 1522
+          "totalPricePerSqm": 1523
         }
       ]
     },
@@ -5668,10 +5566,10 @@
       "key": "pleven",
       "slug": "pleven",
       "stats": {
-        "avgPricePerSqm": 1320,
-        "medianPricePerSqm": 1340,
+        "avgPricePerSqm": 1324,
+        "medianPricePerSqm": 1334,
         "minPricePerSqm": 705,
-        "maxPricePerSqm": 1639,
+        "maxPricePerSqm": 1640,
         "neighbourhoodCount": 11
       },
       "neighbourhoods": [
@@ -5679,32 +5577,32 @@
           "name": "9-ти квартал",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pleven/9-ti-kvartal",
           "oneRoom": {
-            "price": 70149,
-            "pricePerSqm": 1349
+            "price": 57121,
+            "pricePerSqm": 1452
           },
           "twoRoom": {
-            "price": 110224,
+            "price": 110229,
             "pricePerSqm": 1531
           },
           "threeRoom": {
-            "price": 135287,
-            "pricePerSqm": 1437
+            "price": 131579,
+            "pricePerSqm": 1363
           },
-          "totalPricePerSqm": 1434
+          "totalPricePerSqm": 1402
         },
         {
           "name": "Дружба 1",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pleven/druzhba-1",
           "oneRoom": {
-            "price": 50106,
-            "pricePerSqm": 1252
+            "price": 63635,
+            "pricePerSqm": 1256
           },
           "twoRoom": {
-            "price": 79849,
-            "pricePerSqm": 1249
+            "price": 80862,
+            "pricePerSqm": 1247
           },
           "threeRoom": {
-            "price": 117174,
+            "price": 117178,
             "pricePerSqm": 1125
           },
           "totalPricePerSqm": 1201
@@ -5717,31 +5615,31 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 83797,
-            "pricePerSqm": 1202
+            "price": 85066,
+            "pricePerSqm": 1194
           },
           "threeRoom": {
-            "price": 129375,
+            "price": 129475,
             "pricePerSqm": 1266
           },
-          "totalPricePerSqm": 1221
+          "totalPricePerSqm": 1266
         },
         {
           "name": "Дружба 3",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pleven/druzhba-3",
           "oneRoom": {
-            "price": 29663,
-            "pricePerSqm": 1348
+            "price": 41839,
+            "pricePerSqm": 1338
           },
           "twoRoom": {
             "price": 75159,
             "pricePerSqm": 1273
           },
           "threeRoom": {
-            "price": 101716,
-            "pricePerSqm": 1328
+            "price": 98208,
+            "pricePerSqm": 1323
           },
-          "totalPricePerSqm": 1311
+          "totalPricePerSqm": 1300
         },
         {
           "name": "Дружба 4",
@@ -5751,31 +5649,31 @@
             "pricePerSqm": 1221
           },
           "twoRoom": {
-            "price": 85181,
-            "pricePerSqm": 1419
+            "price": 74157,
+            "pricePerSqm": 1235
           },
           "threeRoom": {
-            "price": 92697,
-            "pricePerSqm": 1105
+            "price": 95703,
+            "pricePerSqm": 1157
           },
-          "totalPricePerSqm": 1187
+          "totalPricePerSqm": 1181
         },
         {
           "name": "Идеален център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pleven/idealen-tsentar",
           "oneRoom": {
-            "price": 59326,
-            "pricePerSqm": 1728
+            "price": 66641,
+            "pricePerSqm": 1878
           },
           "twoRoom": {
-            "price": 114142,
-            "pricePerSqm": 1604
+            "price": 114243,
+            "pricePerSqm": 1577
           },
           "threeRoom": {
-            "price": 155330,
+            "price": 154328,
             "pricePerSqm": 1670
           },
-          "totalPricePerSqm": 1639
+          "totalPricePerSqm": 1640
         },
         {
           "name": "Индустриална зона",
@@ -5806,61 +5704,61 @@
             "pricePerSqm": 1477
           },
           "threeRoom": {
-            "price": 134786,
-            "pricePerSqm": 1465
+            "price": 157334,
+            "pricePerSqm": 1548
           },
-          "totalPricePerSqm": 1477
+          "totalPricePerSqm": 1548
         },
         {
           "name": "Мара Денчева",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pleven/mara-dencheva",
           "oneRoom": {
-            "price": 65290,
-            "pricePerSqm": 1609
+            "price": 64841,
+            "pricePerSqm": 1603
           },
           "twoRoom": {
             "price": 117040,
             "pricePerSqm": 1560
           },
           "threeRoom": {
-            "price": 184616,
+            "price": 184857,
             "pricePerSqm": 1603
           },
-          "totalPricePerSqm": 1589
+          "totalPricePerSqm": 1588
         },
         {
           "name": "Сторгозия",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pleven/storgoziya",
           "oneRoom": {
-            "price": 64637,
-            "pricePerSqm": 1576
+            "price": 67343,
+            "pricePerSqm": 1603
           },
           "twoRoom": {
             "price": 82174,
-            "pricePerSqm": 1320
+            "pricePerSqm": 1302
           },
           "threeRoom": {
-            "price": 113736,
-            "pricePerSqm": 1347
+            "price": 110234,
+            "pricePerSqm": 1328
           },
-          "totalPricePerSqm": 1340
+          "totalPricePerSqm": 1334
         },
         {
           "name": "Широк център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pleven/shirok-tsentar",
           "oneRoom": {
             "price": 63138,
-            "pricePerSqm": 1541
+            "pricePerSqm": 1445
           },
           "twoRoom": {
-            "price": 99211,
-            "pricePerSqm": 1372
+            "price": 97206,
+            "pricePerSqm": 1366
           },
           "threeRoom": {
-            "price": 145205,
-            "pricePerSqm": 1437
+            "price": 144144,
+            "pricePerSqm": 1431
           },
-          "totalPricePerSqm": 1411
+          "totalPricePerSqm": 1402
         }
       ]
     },
@@ -5869,11 +5767,11 @@
       "key": "blagoevgrad",
       "slug": "blagoevgrad",
       "stats": {
-        "avgPricePerSqm": 1172,
-        "medianPricePerSqm": 1118,
-        "minPricePerSqm": 987,
-        "maxPricePerSqm": 1453,
-        "neighbourhoodCount": 13
+        "avgPricePerSqm": 1209,
+        "medianPricePerSqm": 1162,
+        "minPricePerSqm": 1032,
+        "maxPricePerSqm": 1567,
+        "neighbourhoodCount": 12
       },
       "neighbourhoods": [
         {
@@ -5884,7 +5782,7 @@
             "pricePerSqm": 1344
           },
           "twoRoom": {
-            "price": 63835,
+            "price": 63134,
             "pricePerSqm": 1002
           },
           "threeRoom": {
@@ -5901,14 +5799,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 67142,
-            "pricePerSqm": 1265
+            "price": 76600,
+            "pricePerSqm": 1332
           },
           "threeRoom": {
-            "price": 108731,
-            "pricePerSqm": 1153
+            "price": 108962,
+            "pricePerSqm": 1177
           },
-          "totalPricePerSqm": 1178
+          "totalPricePerSqm": 1202
         },
         {
           "name": "Бялата висота",
@@ -5918,31 +5816,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 81886,
-            "pricePerSqm": 1092
+            "price": 81934,
+            "pricePerSqm": 1186
           },
           "threeRoom": {
             "price": null,
             "pricePerSqm": null
           },
-          "totalPricePerSqm": 1092
-        },
-        {
-          "name": "Вароша",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-blagoevgrad/varosha",
-          "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "twoRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "threeRoom": {
-            "price": 133283,
-            "pricePerSqm": 1374
-          },
-          "totalPricePerSqm": 1374
+          "totalPricePerSqm": 1186
         },
         {
           "name": "Грамада",
@@ -5973,8 +5854,8 @@
             "pricePerSqm": 1128
           },
           "threeRoom": {
-            "price": 99411,
-            "pricePerSqm": 1173
+            "price": 97186,
+            "pricePerSqm": 1171
           },
           "totalPricePerSqm": 1169
         },
@@ -5982,16 +5863,16 @@
           "name": "Еленово 2",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-blagoevgrad/elenovo-2",
           "oneRoom": {
-            "price": 40084,
-            "pricePerSqm": 1057
+            "price": 40085,
+            "pricePerSqm": 1002
           },
           "twoRoom": {
-            "price": 69251,
-            "pricePerSqm": 1036
+            "price": 69783,
+            "pricePerSqm": 1102
           },
           "threeRoom": {
-            "price": 99812,
-            "pricePerSqm": 1178
+            "price": 103958,
+            "pricePerSqm": 1170
           },
           "totalPricePerSqm": 1102
         },
@@ -6007,10 +5888,10 @@
             "pricePerSqm": 1955
           },
           "threeRoom": {
-            "price": 85181,
-            "pricePerSqm": 987
+            "price": 98208,
+            "pricePerSqm": 1155
           },
-          "totalPricePerSqm": 987
+          "totalPricePerSqm": 1155
         },
         {
           "name": "Идеален център",
@@ -6020,8 +5901,8 @@
             "pricePerSqm": 2004
           },
           "twoRoom": {
-            "price": 99110,
-            "pricePerSqm": 1481
+            "price": 86934,
+            "pricePerSqm": 1492
           },
           "threeRoom": {
             "price": 133283,
@@ -6041,61 +5922,61 @@
             "pricePerSqm": null
           },
           "threeRoom": {
-            "price": 97206,
-            "pricePerSqm": 1143
+            "price": 155330,
+            "pricePerSqm": 1941
           },
-          "totalPricePerSqm": 1229
+          "totalPricePerSqm": 1567
         },
         {
           "name": "Освобождение",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-blagoevgrad/osvobozhdenie",
           "oneRoom": {
-            "price": 52611,
-            "pricePerSqm": 1259
+            "price": 40085,
+            "pricePerSqm": 890
           },
           "twoRoom": {
-            "price": 71316,
-            "pricePerSqm": 1043
+            "price": 71401,
+            "pricePerSqm": 1020
           },
           "threeRoom": {
-            "price": 101014,
-            "pricePerSqm": 1072
+            "price": 99962,
+            "pricePerSqm": 1052
           },
-          "totalPricePerSqm": 1052
+          "totalPricePerSqm": 1032
         },
         {
           "name": "Струмско",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-blagoevgrad/strumsko",
           "oneRoom": {
-            "price": 45095,
+            "price": 44093,
             "pricePerSqm": 1160
           },
           "twoRoom": {
-            "price": 83818,
-            "pricePerSqm": 1282
+            "price": 112739,
+            "pricePerSqm": 1503
           },
           "threeRoom": {
-            "price": 96906,
-            "pricePerSqm": 998
+            "price": 100012,
+            "pricePerSqm": 1002
           },
-          "totalPricePerSqm": 1068
+          "totalPricePerSqm": 1074
         },
         {
           "name": "Широк център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-blagoevgrad/shirok-tsentar",
           "oneRoom": {
-            "price": 72404,
-            "pricePerSqm": 1792
+            "price": 75159,
+            "pricePerSqm": 1878
           },
           "twoRoom": {
-            "price": 79694,
-            "pricePerSqm": 1488
+            "price": 80170,
+            "pricePerSqm": 1536
           },
           "threeRoom": {
             "price": 129901,
-            "pricePerSqm": 1353
+            "pricePerSqm": 1372
           },
-          "totalPricePerSqm": 1366
+          "totalPricePerSqm": 1392
         }
       ]
     },
@@ -6104,7 +5985,7 @@
       "key": "veliko-tarnovo",
       "slug": "veliko-tarnovo",
       "stats": {
-        "avgPricePerSqm": 1500,
+        "avgPricePerSqm": 1510,
         "medianPricePerSqm": 1465,
         "minPricePerSqm": 1111,
         "maxPricePerSqm": 2004,
@@ -6120,13 +6001,13 @@
           },
           "twoRoom": {
             "price": 97206,
-            "pricePerSqm": 1819
+            "pricePerSqm": 1865
           },
           "threeRoom": {
-            "price": 167807,
-            "pricePerSqm": 1842
+            "price": 165351,
+            "pricePerSqm": 1847
           },
-          "totalPricePerSqm": 1793
+          "totalPricePerSqm": 1838
         },
         {
           "name": "Асенов",
@@ -6149,12 +6030,12 @@
           "name": "Бузлуджа",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-veliko-tarnovo/buzludzha",
           "oneRoom": {
-            "price": 48102,
-            "pricePerSqm": 1878
+            "price": 46599,
+            "pricePerSqm": 1850
           },
           "twoRoom": {
             "price": 95202,
-            "pricePerSqm": 1404
+            "pricePerSqm": 1399
           },
           "threeRoom": {
             "price": 147313,
@@ -6175,9 +6056,9 @@
           },
           "threeRoom": {
             "price": 180383,
-            "pricePerSqm": 1431
+            "pricePerSqm": 1665
           },
-          "totalPricePerSqm": 1111
+          "totalPricePerSqm": 1113
         },
         {
           "name": "Зона Б",
@@ -6188,30 +6069,30 @@
           },
           "twoRoom": {
             "price": 98637,
-            "pricePerSqm": 1430
+            "pricePerSqm": 1420
           },
           "threeRoom": {
             "price": 140298,
-            "pricePerSqm": 1401
+            "pricePerSqm": 1435
           },
-          "totalPricePerSqm": 1403
+          "totalPricePerSqm": 1413
         },
         {
           "name": "Картала",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-veliko-tarnovo/kartala",
           "oneRoom": {
-            "price": 75159,
-            "pricePerSqm": 1675
+            "price": 70049,
+            "pricePerSqm": 1670
           },
           "twoRoom": {
-            "price": 121257,
-            "pricePerSqm": 1764
+            "price": 121558,
+            "pricePerSqm": 1819
           },
           "threeRoom": {
-            "price": 150820,
-            "pricePerSqm": 1556
+            "price": 152324,
+            "pricePerSqm": 1508
           },
-          "totalPricePerSqm": 1670
+          "totalPricePerSqm": 1664
         },
         {
           "name": "Колю Фичето",
@@ -6221,12 +6102,12 @@
             "pricePerSqm": 2158
           },
           "twoRoom": {
-            "price": 112739,
-            "pricePerSqm": 1896
+            "price": 109232,
+            "pricePerSqm": 1886
           },
           "threeRoom": {
-            "price": 148315,
-            "pricePerSqm": 1691
+            "price": 151572,
+            "pricePerSqm": 1680
           },
           "totalPricePerSqm": 1768
         },
@@ -6268,18 +6149,18 @@
           "name": "Център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-veliko-tarnovo/tsentar",
           "oneRoom": {
-            "price": 102217,
-            "pricePerSqm": 2224
+            "price": 96455,
+            "pricePerSqm": 3006
           },
           "twoRoom": {
-            "price": 120255,
-            "pricePerSqm": 1855
+            "price": 128272,
+            "pricePerSqm": 1869
           },
           "threeRoom": {
-            "price": 160187,
+            "price": 162345,
             "pricePerSqm": 1670
           },
-          "totalPricePerSqm": 1653
+          "totalPricePerSqm": 1671
         },
         {
           "name": "Чолаковци",
@@ -6289,14 +6170,14 @@
             "pricePerSqm": 1252
           },
           "twoRoom": {
-            "price": 79669,
-            "pricePerSqm": 1621
+            "price": 84179,
+            "pricePerSqm": 1683
           },
           "threeRoom": {
-            "price": 82174,
+            "price": 85181,
             "pricePerSqm": 1084
           },
-          "totalPricePerSqm": 1169
+          "totalPricePerSqm": 1204
         }
       ]
     },
@@ -6305,10 +6186,10 @@
       "key": "shumen",
       "slug": "shumen",
       "stats": {
-        "avgPricePerSqm": 1572,
-        "medianPricePerSqm": 1586,
+        "avgPricePerSqm": 1581,
+        "medianPricePerSqm": 1611,
         "minPricePerSqm": 1212,
-        "maxPricePerSqm": 1822,
+        "maxPricePerSqm": 1829,
         "neighbourhoodCount": 23
       },
       "neighbourhoods": [
@@ -6338,11 +6219,11 @@
           },
           "twoRoom": {
             "price": 90191,
-            "pricePerSqm": 1438
+            "pricePerSqm": 1442
           },
           "threeRoom": {
-            "price": 136514,
-            "pricePerSqm": 1509
+            "price": 136791,
+            "pricePerSqm": 1507
           },
           "totalPricePerSqm": 1503
         },
@@ -6350,18 +6231,18 @@
           "name": "Басейна",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-shumen/baseyna",
           "oneRoom": {
-            "price": 85932,
-            "pricePerSqm": 1953
+            "price": 86684,
+            "pricePerSqm": 1970
           },
           "twoRoom": {
-            "price": 98208,
-            "pricePerSqm": 1510
+            "price": 118251,
+            "pricePerSqm": 1850
           },
           "threeRoom": {
             "price": 102718,
             "pricePerSqm": 1334
           },
-          "totalPricePerSqm": 1507
+          "totalPricePerSqm": 1787
         },
         {
           "name": "Болницата",
@@ -6371,8 +6252,8 @@
             "pricePerSqm": 1631
           },
           "twoRoom": {
-            "price": 94200,
-            "pricePerSqm": 1503
+            "price": 95202,
+            "pricePerSqm": 1510
           },
           "threeRoom": {
             "price": 158837,
@@ -6384,35 +6265,35 @@
           "name": "Боян Българанов 1",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-shumen/boyan-balgaranov-1",
           "oneRoom": {
-            "price": 61631,
+            "price": 61881,
             "pricePerSqm": 1503
           },
           "twoRoom": {
             "price": 82074,
-            "pricePerSqm": 1346
+            "pricePerSqm": 1349
           },
           "threeRoom": {
             "price": 135287,
             "pricePerSqm": 1703
           },
-          "totalPricePerSqm": 1451
+          "totalPricePerSqm": 1480
         },
         {
           "name": "Боян Българанов 2",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-shumen/boyan-balgaranov-2",
           "oneRoom": {
-            "price": 62132,
-            "pricePerSqm": 1479
+            "price": 63635,
+            "pricePerSqm": 1447
           },
           "twoRoom": {
             "price": 91194,
             "pricePerSqm": 1364
           },
           "threeRoom": {
-            "price": 114243,
-            "pricePerSqm": 1328
+            "price": 112038,
+            "pricePerSqm": 1302
           },
-          "totalPricePerSqm": 1380
+          "totalPricePerSqm": 1364
         },
         {
           "name": "Бялата пръст",
@@ -6439,11 +6320,11 @@
             "pricePerSqm": 1918
           },
           "twoRoom": {
-            "price": 110234,
-            "pricePerSqm": 1709
+            "price": 105223,
+            "pricePerSqm": 1618
           },
           "threeRoom": {
-            "price": 133083,
+            "price": 133183,
             "pricePerSqm": 1603
           },
           "totalPricePerSqm": 1611
@@ -6456,11 +6337,11 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 87801,
+            "price": 87794,
             "pricePerSqm": 1513
           },
           "threeRoom": {
-            "price": 140298,
+            "price": 127150,
             "pricePerSqm": 1505
           },
           "totalPricePerSqm": 1513
@@ -6497,24 +6378,24 @@
             "price": 105825,
             "pricePerSqm": 1225
           },
-          "totalPricePerSqm": 1738
+          "totalPricePerSqm": 1656
         },
         {
           "name": "Добруджански",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-shumen/dobrudzhanski",
           "oneRoom": {
-            "price": 74658,
-            "pricePerSqm": 1822
+            "price": 74157,
+            "pricePerSqm": 1765
           },
           "twoRoom": {
             "price": 107628,
-            "pricePerSqm": 1593
+            "pricePerSqm": 1584
           },
           "threeRoom": {
-            "price": 138819,
-            "pricePerSqm": 1592
+            "price": 138795,
+            "pricePerSqm": 1596
           },
-          "totalPricePerSqm": 1620
+          "totalPricePerSqm": 1622
         },
         {
           "name": "Еверест",
@@ -6525,11 +6406,11 @@
           },
           "twoRoom": {
             "price": 75159,
-            "pricePerSqm": 1212
+            "pricePerSqm": 1191
           },
           "threeRoom": {
-            "price": 135287,
-            "pricePerSqm": 1626
+            "price": 132782,
+            "pricePerSqm": 1569
           },
           "totalPricePerSqm": 1212
         },
@@ -6563,9 +6444,9 @@
           },
           "threeRoom": {
             "price": 130277,
-            "pricePerSqm": 1540
+            "pricePerSqm": 1536
           },
-          "totalPricePerSqm": 1586
+          "totalPricePerSqm": 1565
         },
         {
           "name": "Мътница",
@@ -6593,13 +6474,13 @@
           },
           "twoRoom": {
             "price": 110234,
-            "pricePerSqm": 1648
+            "pricePerSqm": 1624
           },
           "threeRoom": {
             "price": 185394,
-            "pricePerSqm": 1699
+            "pricePerSqm": 1696
           },
-          "totalPricePerSqm": 1657
+          "totalPricePerSqm": 1646
         },
         {
           "name": "Пожарната",
@@ -6616,7 +6497,7 @@
             "price": 139296,
             "pricePerSqm": 1574
           },
-          "totalPricePerSqm": 1488
+          "totalPricePerSqm": 1503
         },
         {
           "name": "Томбул джамия",
@@ -6630,27 +6511,27 @@
             "pricePerSqm": 2036
           },
           "threeRoom": {
-            "price": 129776,
+            "price": 130026,
             "pricePerSqm": 1707
           },
-          "totalPricePerSqm": 1743
+          "totalPricePerSqm": 1750
         },
         {
           "name": "Тракия",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-shumen/trakiya",
           "oneRoom": {
-            "price": 76162,
-            "pricePerSqm": 1787
+            "price": 76663,
+            "pricePerSqm": 1778
           },
           "twoRoom": {
             "price": 98208,
-            "pricePerSqm": 1517
+            "pricePerSqm": 1520
           },
           "threeRoom": {
-            "price": 132281,
-            "pricePerSqm": 1543
+            "price": 133011,
+            "pricePerSqm": 1558
           },
-          "totalPricePerSqm": 1563
+          "totalPricePerSqm": 1569
         },
         {
           "name": "Херсон",
@@ -6661,30 +6542,30 @@
           },
           "twoRoom": {
             "price": 103219,
-            "pricePerSqm": 1822
+            "pricePerSqm": 1837
           },
           "threeRoom": {
-            "price": 145309,
-            "pricePerSqm": 1777
+            "price": 146311,
+            "pricePerSqm": 1890
           },
-          "totalPricePerSqm": 1822
+          "totalPricePerSqm": 1829
         },
         {
           "name": "Център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-shumen/tsentar",
           "oneRoom": {
-            "price": 78166,
-            "pricePerSqm": 1912
+            "price": 77164,
+            "pricePerSqm": 1867
           },
           "twoRoom": {
             "price": 120255,
-            "pricePerSqm": 1620
+            "pricePerSqm": 1619
           },
           "threeRoom": {
-            "price": 147313,
+            "price": 147152,
             "pricePerSqm": 1689
           },
-          "totalPricePerSqm": 1670
+          "totalPricePerSqm": 1664
         },
         {
           "name": "в.з. Смесе",
@@ -6710,8 +6591,8 @@
       "key": "dobrich",
       "slug": "dobrich",
       "stats": {
-        "avgPricePerSqm": 984,
-        "medianPricePerSqm": 988,
+        "avgPricePerSqm": 982,
+        "medianPricePerSqm": 1001,
         "minPricePerSqm": 567,
         "maxPricePerSqm": 1367,
         "neighbourhoodCount": 22
@@ -6742,14 +6623,14 @@
             "pricePerSqm": 1146
           },
           "twoRoom": {
-            "price": 98208,
-            "pricePerSqm": 1444
+            "price": null,
+            "pricePerSqm": null
           },
           "threeRoom": {
             "price": 122260,
             "pricePerSqm": 1222
           },
-          "totalPricePerSqm": 1184
+          "totalPricePerSqm": 1146
         },
         {
           "name": "Добротица - Албенска",
@@ -6764,9 +6645,9 @@
           },
           "threeRoom": {
             "price": 122761,
-            "pricePerSqm": 1200
+            "pricePerSqm": 1182
           },
-          "totalPricePerSqm": 1200
+          "totalPricePerSqm": 1182
         },
         {
           "name": "Добротица - Варненска",
@@ -6861,14 +6742,14 @@
             "pricePerSqm": 1034
           },
           "twoRoom": {
-            "price": 58123,
-            "pricePerSqm": 1002
+            "price": 53614,
+            "pricePerSqm": 924
           },
           "threeRoom": {
             "price": 65138,
             "pricePerSqm": 916
           },
-          "totalPricePerSqm": 947
+          "totalPricePerSqm": 930
         },
         {
           "name": "Енергоразпределение",
@@ -6885,7 +6766,7 @@
             "price": 109232,
             "pricePerSqm": 1444
           },
-          "totalPricePerSqm": 964
+          "totalPricePerSqm": 960
         },
         {
           "name": "ЖП Гара",
@@ -7031,14 +6912,14 @@
             "pricePerSqm": 1268
           },
           "twoRoom": {
-            "price": 65138,
-            "pricePerSqm": 970
+            "price": 63635,
+            "pricePerSqm": 1002
           },
           "threeRoom": {
             "price": 75832,
             "pricePerSqm": 864
           },
-          "totalPricePerSqm": 1005
+          "totalPricePerSqm": 1033
         },
         {
           "name": "Христо Ботев",
@@ -7065,14 +6946,14 @@
             "pricePerSqm": 1212
           },
           "twoRoom": {
-            "price": 88187,
-            "pricePerSqm": 1318
+            "price": 90091,
+            "pricePerSqm": 1322
           },
           "threeRoom": {
             "price": 110234,
             "pricePerSqm": 1151
           },
-          "totalPricePerSqm": 1127
+          "totalPricePerSqm": 1135
         },
         {
           "name": "Червената пръст",
@@ -7098,10 +6979,10 @@
       "key": "pazardzhik",
       "slug": "pazardzhik",
       "stats": {
-        "avgPricePerSqm": 1069,
-        "medianPricePerSqm": 1103,
+        "avgPricePerSqm": 1070,
+        "medianPricePerSqm": 1104,
         "minPricePerSqm": 668,
-        "maxPricePerSqm": 1248,
+        "maxPricePerSqm": 1252,
         "neighbourhoodCount": 13
       },
       "neighbourhoods": [
@@ -7113,31 +6994,31 @@
             "pricePerSqm": 1047
           },
           "twoRoom": {
-            "price": 75159,
-            "pricePerSqm": 1080
+            "price": 72654,
+            "pricePerSqm": 1062
           },
           "threeRoom": {
-            "price": 99211,
-            "pricePerSqm": 1012
+            "price": 99160,
+            "pricePerSqm": 1007
           },
-          "totalPricePerSqm": 1031
+          "totalPricePerSqm": 1014
         },
         {
           "name": "Идеален център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pazardzhik/idealen-tsentar",
           "oneRoom": {
-            "price": 53614,
-            "pricePerSqm": 1191
+            "price": null,
+            "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 90191,
+            "price": 80170,
             "pricePerSqm": 1157
           },
           "threeRoom": {
             "price": 115245,
             "pricePerSqm": 1336
           },
-          "totalPricePerSqm": 1231
+          "totalPricePerSqm": 1252
         },
         {
           "name": "Изток",
@@ -7147,14 +7028,14 @@
             "pricePerSqm": 953
           },
           "twoRoom": {
-            "price": 60127,
-            "pricePerSqm": 887
+            "price": 61631,
+            "pricePerSqm": 896
           },
           "threeRoom": {
             "price": 89690,
             "pricePerSqm": 1038
           },
-          "totalPricePerSqm": 970
+          "totalPricePerSqm": 1002
         },
         {
           "name": "Младост",
@@ -7181,12 +7062,12 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 70148,
-            "pricePerSqm": 1091
+            "price": 70149,
+            "pricePerSqm": 1131
           },
           "threeRoom": {
             "price": 95202,
-            "pricePerSqm": 1161
+            "pricePerSqm": 1095
           },
           "totalPricePerSqm": 1131
         },
@@ -7215,8 +7096,8 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 82826,
-            "pricePerSqm": 974
+            "price": 82776,
+            "pricePerSqm": 973
           },
           "threeRoom": {
             "price": 103620,
@@ -7250,13 +7131,13 @@
           },
           "twoRoom": {
             "price": 85181,
-            "pricePerSqm": 1199
+            "pricePerSqm": 1286
           },
           "threeRoom": {
-            "price": 135037,
-            "pricePerSqm": 1240
+            "price": 120255,
+            "pricePerSqm": 1252
           },
-          "totalPricePerSqm": 1202
+          "totalPricePerSqm": 1227
         },
         {
           "name": "Ставропол",
@@ -7266,14 +7147,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 76162,
-            "pricePerSqm": 1153
+            "price": 78166,
+            "pricePerSqm": 1207
           },
           "threeRoom": {
-            "price": 110234,
-            "pricePerSqm": 1102
+            "price": 109308,
+            "pricePerSqm": 902
           },
-          "totalPricePerSqm": 1103
+          "totalPricePerSqm": 1104
         },
         {
           "name": "Устрем",
@@ -7283,14 +7164,14 @@
             "pricePerSqm": 1202
           },
           "twoRoom": {
-            "price": 80671,
-            "pricePerSqm": 1138
+            "price": 73656,
+            "pricePerSqm": 1067
           },
           "threeRoom": {
             "price": 106226,
             "pricePerSqm": 1166
           },
-          "totalPricePerSqm": 1160
+          "totalPricePerSqm": 1117
         },
         {
           "name": "Център",
@@ -7300,14 +7181,14 @@
             "pricePerSqm": 1435
           },
           "twoRoom": {
-            "price": 76086,
-            "pricePerSqm": 1157
+            "price": 75761,
+            "pricePerSqm": 1152
           },
           "threeRoom": {
-            "price": 103219,
-            "pricePerSqm": 1097
+            "price": 103019,
+            "pricePerSqm": 1098
           },
-          "totalPricePerSqm": 1106
+          "totalPricePerSqm": 1104
         },
         {
           "name": "Ябълките",
@@ -7333,8 +7214,8 @@
       "key": "haskovo",
       "slug": "haskovo",
       "stats": {
-        "avgPricePerSqm": 1127,
-        "medianPricePerSqm": 1140,
+        "avgPricePerSqm": 1136,
+        "medianPricePerSqm": 1148,
         "minPricePerSqm": 694,
         "maxPricePerSqm": 1910,
         "neighbourhoodCount": 19
@@ -7352,10 +7233,10 @@
             "pricePerSqm": 1109
           },
           "threeRoom": {
-            "price": 107905,
-            "pricePerSqm": 1130
+            "price": 105091,
+            "pricePerSqm": 1100
           },
-          "totalPricePerSqm": 1105
+          "totalPricePerSqm": 1098
         },
         {
           "name": "Болярово",
@@ -7382,14 +7263,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 94801,
-            "pricePerSqm": 1316
+            "price": null,
+            "pricePerSqm": null
           },
           "threeRoom": {
-            "price": 144597,
-            "pricePerSqm": 1439
+            "price": 71732,
+            "pricePerSqm": 788
           },
-          "totalPricePerSqm": 1111
+          "totalPricePerSqm": 895
         },
         {
           "name": "Възраждане",
@@ -7399,14 +7280,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 61485,
-            "pricePerSqm": 1002
+            "price": 62309,
+            "pricePerSqm": 994
           },
           "threeRoom": {
-            "price": 90091,
-            "pricePerSqm": 1096
+            "price": 80170,
+            "pricePerSqm": 948
           },
-          "totalPricePerSqm": 1002
+          "totalPricePerSqm": 986
         },
         {
           "name": "Дружба 1",
@@ -7417,11 +7298,11 @@
           },
           "twoRoom": {
             "price": 75159,
-            "pricePerSqm": 1230
+            "pricePerSqm": 1116
           },
           "threeRoom": {
-            "price": 97206,
-            "pricePerSqm": 1259
+            "price": 105223,
+            "pricePerSqm": 1373
           },
           "totalPricePerSqm": 1247
         },
@@ -7440,7 +7321,7 @@
             "price": 84179,
             "pricePerSqm": 1052
           },
-          "totalPricePerSqm": 1021
+          "totalPricePerSqm": 1052
         },
         {
           "name": "Куба",
@@ -7450,14 +7331,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 64113,
-            "pricePerSqm": 1034
+            "price": 55617,
+            "pricePerSqm": 951
           },
           "threeRoom": {
             "price": 111812,
-            "pricePerSqm": 1084
+            "pricePerSqm": 1072
           },
-          "totalPricePerSqm": 1060
+          "totalPricePerSqm": 1006
         },
         {
           "name": "Любен Каравелов",
@@ -7467,14 +7348,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 91695,
-            "pricePerSqm": 1432
+            "price": 86919,
+            "pricePerSqm": 1302
           },
           "threeRoom": {
             "price": 110234,
-            "pricePerSqm": 1151
+            "pricePerSqm": 1136
           },
-          "totalPricePerSqm": 1302
+          "totalPricePerSqm": 1300
         },
         {
           "name": "Македонски",
@@ -7488,10 +7369,10 @@
             "pricePerSqm": 1503
           },
           "threeRoom": {
-            "price": 110234,
-            "pricePerSqm": 1002
+            "price": 109633,
+            "pricePerSqm": 1052
           },
-          "totalPricePerSqm": 1002
+          "totalPricePerSqm": 1052
         },
         {
           "name": "Младежки хълм",
@@ -7501,14 +7382,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 79111,
-            "pricePerSqm": 1135
+            "price": 90267,
+            "pricePerSqm": 1160
           },
           "threeRoom": {
-            "price": 117249,
-            "pricePerSqm": 1172
+            "price": 107785,
+            "pricePerSqm": 1191
           },
-          "totalPricePerSqm": 1172
+          "totalPricePerSqm": 1184
         },
         {
           "name": "Овчарски",
@@ -7522,27 +7403,27 @@
             "pricePerSqm": 1200
           },
           "threeRoom": {
-            "price": 124633,
-            "pricePerSqm": 1205
+            "price": 126954,
+            "pricePerSqm": 1207
           },
-          "totalPricePerSqm": 1140
+          "totalPricePerSqm": 1188
         },
         {
           "name": "Орфей",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-haskovo/orfey",
           "oneRoom": {
-            "price": 52978,
-            "pricePerSqm": 1201
+            "price": 45095,
+            "pricePerSqm": 1186
           },
           "twoRoom": {
-            "price": 97298,
-            "pricePerSqm": 1206
+            "price": 59626,
+            "pricePerSqm": 977
           },
           "threeRoom": {
-            "price": 119880,
-            "pricePerSqm": 1207
+            "price": 110234,
+            "pricePerSqm": 1281
           },
-          "totalPricePerSqm": 1206
+          "totalPricePerSqm": 1139
         },
         {
           "name": "Промишлена зона - Изток",
@@ -7590,10 +7471,10 @@
             "pricePerSqm": null
           },
           "threeRoom": {
-            "price": 73155,
-            "pricePerSqm": 674
+            "price": 75006,
+            "pricePerSqm": 1251
           },
-          "totalPricePerSqm": 739
+          "totalPricePerSqm": 1251
         },
         {
           "name": "Тракийски",
@@ -7607,10 +7488,10 @@
             "pricePerSqm": 1265
           },
           "threeRoom": {
-            "price": 117665,
-            "pricePerSqm": 1147
+            "price": 121721,
+            "pricePerSqm": 1148
           },
-          "totalPricePerSqm": 1147
+          "totalPricePerSqm": 1148
         },
         {
           "name": "Училищни",
@@ -7620,14 +7501,14 @@
             "pricePerSqm": 1454
           },
           "twoRoom": {
-            "price": 87185,
-            "pricePerSqm": 1422
+            "price": 84179,
+            "pricePerSqm": 1387
           },
           "threeRoom": {
-            "price": 135287,
-            "pricePerSqm": 1218
+            "price": 122460,
+            "pricePerSqm": 1193
           },
-          "totalPricePerSqm": 1202
+          "totalPricePerSqm": 1176
         },
         {
           "name": "Хисаря",
@@ -7654,14 +7535,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 93651,
-            "pricePerSqm": 1444
+            "price": 92434,
+            "pricePerSqm": 1373
           },
           "threeRoom": {
-            "price": 117249,
-            "pricePerSqm": 1240
+            "price": 102818,
+            "pricePerSqm": 1196
           },
-          "totalPricePerSqm": 1301
+          "totalPricePerSqm": 1202
         }
       ]
     },
@@ -7670,10 +7551,10 @@
       "key": "sliven",
       "slug": "sliven",
       "stats": {
-        "avgPricePerSqm": 1175,
+        "avgPricePerSqm": 1163,
         "medianPricePerSqm": 1149,
-        "minPricePerSqm": 850,
-        "maxPricePerSqm": 1559,
+        "minPricePerSqm": 874,
+        "maxPricePerSqm": 1548,
         "neighbourhoodCount": 11
       },
       "neighbourhoods": [
@@ -7685,14 +7566,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 66641,
-            "pricePerSqm": 1041
+            "price": 64386,
+            "pricePerSqm": 1006
           },
           "threeRoom": {
             "price": 196417,
             "pricePerSqm": 1163
           },
-          "totalPricePerSqm": 1041
+          "totalPricePerSqm": 1036
         },
         {
           "name": "Даме Груев",
@@ -7706,7 +7587,7 @@
             "pricePerSqm": 1002
           },
           "threeRoom": {
-            "price": 108731,
+            "price": 107228,
             "pricePerSqm": 1136
           },
           "totalPricePerSqm": 1013
@@ -7719,14 +7600,14 @@
             "pricePerSqm": 1448
           },
           "twoRoom": {
-            "price": 75660,
-            "pricePerSqm": 1201
+            "price": 76162,
+            "pricePerSqm": 1213
           },
           "threeRoom": {
             "price": 117249,
             "pricePerSqm": 1364
           },
-          "totalPricePerSqm": 1327
+          "totalPricePerSqm": 1330
         },
         {
           "name": "Клуцохор",
@@ -7743,7 +7624,7 @@
             "price": 90191,
             "pricePerSqm": 850
           },
-          "totalPricePerSqm": 850
+          "totalPricePerSqm": 959
         },
         {
           "name": "Колю Фичето",
@@ -7770,14 +7651,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 82174,
-            "pricePerSqm": 1308
+            "price": 70149,
+            "pricePerSqm": 1047
           },
           "threeRoom": {
             "price": 98208,
             "pricePerSqm": 701
           },
-          "totalPricePerSqm": 1047
+          "totalPricePerSqm": 874
         },
         {
           "name": "Ново село",
@@ -7787,14 +7668,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 103119,
+            "price": 98208,
             "pricePerSqm": 1402
           },
           "threeRoom": {
-            "price": 145309,
-            "pricePerSqm": 1201
+            "price": 135037,
+            "pricePerSqm": 1157
           },
-          "totalPricePerSqm": 1265
+          "totalPricePerSqm": 1159
         },
         {
           "name": "Руски",
@@ -7821,14 +7702,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 75159,
-            "pricePerSqm": 1302
+            "price": 85181,
+            "pricePerSqm": 1346
           },
           "threeRoom": {
             "price": 172366,
             "pricePerSqm": 1499
           },
-          "totalPricePerSqm": 1346
+          "totalPricePerSqm": 1359
         },
         {
           "name": "Стоян Заимов",
@@ -7838,14 +7719,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 80170,
-            "pricePerSqm": 1457
+            "price": 77665,
+            "pricePerSqm": 1454
           },
           "threeRoom": {
             "price": 108230,
             "pricePerSqm": 1369
           },
-          "totalPricePerSqm": 1413
+          "totalPricePerSqm": 1451
         },
         {
           "name": "Център",
@@ -7855,14 +7736,14 @@
             "pricePerSqm": 1336
           },
           "twoRoom": {
-            "price": 92697,
+            "price": 87310,
             "pricePerSqm": 1611
           },
           "threeRoom": {
-            "price": 150319,
-            "pricePerSqm": 1553
+            "price": 144808,
+            "pricePerSqm": 1548
           },
-          "totalPricePerSqm": 1559
+          "totalPricePerSqm": 1548
         }
       ]
     },
@@ -7871,11 +7752,11 @@
       "key": "pernik",
       "slug": "pernik",
       "stats": {
-        "avgPricePerSqm": 1401,
-        "medianPricePerSqm": 1397,
+        "avgPricePerSqm": 1427,
+        "medianPricePerSqm": 1429,
         "minPricePerSqm": 697,
-        "maxPricePerSqm": 2131,
-        "neighbourhoodCount": 21
+        "maxPricePerSqm": 1915,
+        "neighbourhoodCount": 20
       },
       "neighbourhoods": [
         {
@@ -7890,10 +7771,10 @@
             "pricePerSqm": 960
           },
           "threeRoom": {
-            "price": 60117,
-            "pricePerSqm": 500
+            "price": null,
+            "pricePerSqm": null
           },
-          "totalPricePerSqm": 730
+          "totalPricePerSqm": 960
         },
         {
           "name": "Варош",
@@ -7921,30 +7802,30 @@
           },
           "twoRoom": {
             "price": 91194,
-            "pricePerSqm": 1468
+            "pricePerSqm": 1578
           },
           "threeRoom": {
-            "price": 110234,
-            "pricePerSqm": 1371
+            "price": 113992,
+            "pricePerSqm": 1347
           },
-          "totalPricePerSqm": 1434
+          "totalPricePerSqm": 1468
         },
         {
           "name": "Изток",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/iztok",
           "oneRoom": {
-            "price": 64336,
-            "pricePerSqm": 1470
+            "price": 66491,
+            "pricePerSqm": 1528
           },
           "twoRoom": {
-            "price": 101273,
-            "pricePerSqm": 1358
+            "price": 104472,
+            "pricePerSqm": 1377
           },
           "threeRoom": {
-            "price": 144278,
+            "price": 150219,
             "pricePerSqm": 1352
           },
-          "totalPricePerSqm": 1365
+          "totalPricePerSqm": 1382
         },
         {
           "name": "Каменина",
@@ -7964,23 +7845,6 @@
           "totalPricePerSqm": 697
         },
         {
-          "name": "Кристал",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/kristal",
-          "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "twoRoom": {
-            "price": 58123,
-            "pricePerSqm": 1162
-          },
-          "threeRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "totalPricePerSqm": 1162
-        },
-        {
           "name": "Ладовица",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/ladovitsa",
           "oneRoom": {
@@ -7988,14 +7852,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 90973,
-            "pricePerSqm": 1367
+            "price": 145309,
+            "pricePerSqm": 1901
           },
           "threeRoom": {
-            "price": 197605,
-            "pricePerSqm": 1382
+            "price": 212973,
+            "pricePerSqm": 1733
           },
-          "totalPricePerSqm": 1382
+          "totalPricePerSqm": 1558
         },
         {
           "name": "Могиличе",
@@ -8022,14 +7886,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 95092,
-            "pricePerSqm": 1864
+            "price": 91083,
+            "pricePerSqm": 1785
           },
           "threeRoom": {
             "price": null,
             "pricePerSqm": null
           },
-          "totalPricePerSqm": 1864
+          "totalPricePerSqm": 1785
         },
         {
           "name": "Мошино",
@@ -8043,17 +7907,17 @@
             "pricePerSqm": 1569
           },
           "threeRoom": {
-            "price": 120255,
-            "pricePerSqm": 1296
+            "price": 115245,
+            "pricePerSqm": 1252
           },
-          "totalPricePerSqm": 1419
+          "totalPricePerSqm": 1416
         },
         {
           "name": "Пригаров район",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/prigarov-rayon",
           "oneRoom": {
-            "price": 25053,
-            "pricePerSqm": 511
+            "price": null,
+            "pricePerSqm": null
           },
           "twoRoom": {
             "price": 72053,
@@ -8063,14 +7927,14 @@
             "price": 159339,
             "pricePerSqm": 1770
           },
-          "totalPricePerSqm": 1169
+          "totalPricePerSqm": 1252
         },
         {
           "name": "Проучване",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/prouchvane",
           "oneRoom": {
-            "price": 61130,
-            "pricePerSqm": 1328
+            "price": 65138,
+            "pricePerSqm": 1400
           },
           "twoRoom": {
             "price": null,
@@ -8080,7 +7944,7 @@
             "price": null,
             "pricePerSqm": null
           },
-          "totalPricePerSqm": 1328
+          "totalPricePerSqm": 1400
         },
         {
           "name": "Ралица",
@@ -8094,10 +7958,10 @@
             "pricePerSqm": 1031
           },
           "threeRoom": {
-            "price": 125266,
-            "pricePerSqm": 1402
+            "price": 146812,
+            "pricePerSqm": 1438
           },
-          "totalPricePerSqm": 1397
+          "totalPricePerSqm": 1402
         },
         {
           "name": "Рено",
@@ -8107,21 +7971,21 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 102718,
-            "pricePerSqm": 1669
+            "price": 129275,
+            "pricePerSqm": 1873
           },
           "threeRoom": {
             "price": 150219,
             "pricePerSqm": 1914
           },
-          "totalPricePerSqm": 1908
+          "totalPricePerSqm": 1914
         },
         {
           "name": "Селото",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/seloto",
           "oneRoom": {
-            "price": 89189,
-            "pricePerSqm": 2229
+            "price": null,
+            "pricePerSqm": null
           },
           "twoRoom": {
             "price": 130176,
@@ -8131,7 +7995,7 @@
             "price": null,
             "pricePerSqm": null
           },
-          "totalPricePerSqm": 2131
+          "totalPricePerSqm": 1763
         },
         {
           "name": "Твърди ливади",
@@ -8141,31 +8005,31 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 106226,
-            "pricePerSqm": 1610
+            "price": 105223,
+            "pricePerSqm": 1663
           },
           "threeRoom": {
             "price": 99211,
             "pricePerSqm": 1240
           },
-          "totalPricePerSqm": 1427
+          "totalPricePerSqm": 1481
         },
         {
           "name": "Тева",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/teva",
           "oneRoom": {
-            "price": 60117,
-            "pricePerSqm": 1252
+            "price": 60127,
+            "pricePerSqm": 1227
           },
           "twoRoom": {
-            "price": 80120,
-            "pricePerSqm": 1178
+            "price": 80170,
+            "pricePerSqm": 1195
           },
           "threeRoom": {
-            "price": 110234,
-            "pricePerSqm": 1211
+            "price": 112739,
+            "pricePerSqm": 1265
           },
-          "totalPricePerSqm": 1199
+          "totalPricePerSqm": 1212
         },
         {
           "name": "Христо Ботев",
@@ -8205,18 +8069,18 @@
           "name": "Център",
           "link": "//www.imot.bg/sredni-ceni/prodazhbi-pernik/tsentar",
           "oneRoom": {
-            "price": 75159,
-            "pricePerSqm": 1711
+            "price": 73657,
+            "pricePerSqm": 1714
           },
           "twoRoom": {
-            "price": 114767,
+            "price": 112238,
             "pricePerSqm": 1870
           },
           "threeRoom": {
-            "price": 168358,
-            "pricePerSqm": 1759
+            "price": 169861,
+            "pricePerSqm": 1796
           },
-          "totalPricePerSqm": 1769
+          "totalPricePerSqm": 1803
         },
         {
           "name": "Църква",
@@ -8242,11 +8106,11 @@
       "key": "yambol",
       "slug": "yambol",
       "stats": {
-        "avgPricePerSqm": 1328,
-        "medianPricePerSqm": 1307,
+        "avgPricePerSqm": 1282,
+        "medianPricePerSqm": 1298,
         "minPricePerSqm": 896,
-        "maxPricePerSqm": 1906,
-        "neighbourhoodCount": 14
+        "maxPricePerSqm": 1508,
+        "neighbourhoodCount": 13
       },
       "neighbourhoods": [
         {
@@ -8265,23 +8129,6 @@
             "pricePerSqm": 1805
           },
           "totalPricePerSqm": 1298
-        },
-        {
-          "name": "Боровец",
-          "link": "//www.imot.bg/sredni-ceni/prodazhbi-yambol/borovets",
-          "oneRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "twoRoom": {
-            "price": null,
-            "pricePerSqm": null
-          },
-          "threeRoom": {
-            "price": 234498,
-            "pricePerSqm": 1906
-          },
-          "totalPricePerSqm": 1906
         },
         {
           "name": "Възраждане",
@@ -8308,14 +8155,14 @@
             "pricePerSqm": null
           },
           "twoRoom": {
-            "price": 92196,
-            "pricePerSqm": 1418
+            "price": null,
+            "pricePerSqm": null
           },
           "threeRoom": {
             "price": 118452,
             "pricePerSqm": 1346
           },
-          "totalPricePerSqm": 1382
+          "totalPricePerSqm": 1346
         },
         {
           "name": "Георги Бенковски",
@@ -8346,8 +8193,8 @@
             "pricePerSqm": 1314
           },
           "threeRoom": {
-            "price": 150319,
-            "pricePerSqm": 1391
+            "price": 165351,
+            "pricePerSqm": 1777
           },
           "totalPricePerSqm": 1261
         },
@@ -8478,14 +8325,14 @@
             "pricePerSqm": 1634
           },
           "twoRoom": {
-            "price": 94200,
-            "pricePerSqm": 1485
+            "price": 99611,
+            "pricePerSqm": 1529
           },
           "threeRoom": {
             "price": 133283,
             "pricePerSqm": 1508
           },
-          "totalPricePerSqm": 1494
+          "totalPricePerSqm": 1508
         }
       ]
     }
