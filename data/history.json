@@ -32407,5 +32407,122 @@
         "neighbourhoodCount": 13
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "cities": [
+      {
+        "city": "София",
+        "key": "sofia",
+        "avgPricePerSqm": 2581,
+        "medianPricePerSqm": 2505,
+        "neighbourhoodCount": 143
+      },
+      {
+        "city": "Пловдив",
+        "key": "plovdiv",
+        "avgPricePerSqm": 1588,
+        "medianPricePerSqm": 1512,
+        "neighbourhoodCount": 38
+      },
+      {
+        "city": "Варна",
+        "key": "varna",
+        "avgPricePerSqm": 2124,
+        "medianPricePerSqm": 1993,
+        "neighbourhoodCount": 66
+      },
+      {
+        "city": "Бургас",
+        "key": "burgas",
+        "avgPricePerSqm": 1642,
+        "medianPricePerSqm": 1653,
+        "neighbourhoodCount": 25
+      },
+      {
+        "city": "Русе",
+        "key": "ruse",
+        "avgPricePerSqm": 1312,
+        "medianPricePerSqm": 1302,
+        "neighbourhoodCount": 25
+      },
+      {
+        "city": "Стара Загора",
+        "key": "stara-zagora",
+        "avgPricePerSqm": 1391,
+        "medianPricePerSqm": 1438,
+        "neighbourhoodCount": 25
+      },
+      {
+        "city": "Плевен",
+        "key": "pleven",
+        "avgPricePerSqm": 1324,
+        "medianPricePerSqm": 1334,
+        "neighbourhoodCount": 11
+      },
+      {
+        "city": "Благоевград",
+        "key": "blagoevgrad",
+        "avgPricePerSqm": 1209,
+        "medianPricePerSqm": 1162,
+        "neighbourhoodCount": 12
+      },
+      {
+        "city": "Велико Търново",
+        "key": "veliko-tarnovo",
+        "avgPricePerSqm": 1510,
+        "medianPricePerSqm": 1465,
+        "neighbourhoodCount": 11
+      },
+      {
+        "city": "Шумен",
+        "key": "shumen",
+        "avgPricePerSqm": 1581,
+        "medianPricePerSqm": 1611,
+        "neighbourhoodCount": 23
+      },
+      {
+        "city": "Добрич",
+        "key": "dobrich",
+        "avgPricePerSqm": 982,
+        "medianPricePerSqm": 1001,
+        "neighbourhoodCount": 22
+      },
+      {
+        "city": "Пазарджик",
+        "key": "pazardzhik",
+        "avgPricePerSqm": 1070,
+        "medianPricePerSqm": 1104,
+        "neighbourhoodCount": 13
+      },
+      {
+        "city": "Хасково",
+        "key": "haskovo",
+        "avgPricePerSqm": 1136,
+        "medianPricePerSqm": 1148,
+        "neighbourhoodCount": 19
+      },
+      {
+        "city": "Сливен",
+        "key": "sliven",
+        "avgPricePerSqm": 1163,
+        "medianPricePerSqm": 1149,
+        "neighbourhoodCount": 11
+      },
+      {
+        "city": "Перник",
+        "key": "pernik",
+        "avgPricePerSqm": 1427,
+        "medianPricePerSqm": 1429,
+        "neighbourhoodCount": 20
+      },
+      {
+        "city": "Ямбол",
+        "key": "yambol",
+        "avgPricePerSqm": 1282,
+        "medianPricePerSqm": 1298,
+        "neighbourhoodCount": 13
+      }
+    ]
   }
 ]
